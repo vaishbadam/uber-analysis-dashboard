@@ -1,0 +1,8 @@
+-- Optional Power BI measures. Rename the imported table to uber_trips.
+Total Trips = COUNTROWS(uber_trips)
+Completed Trips = CALCULATE(COUNTROWS(uber_trips), uber_trips[trip_status] = "Completed")
+Cancelled Trips = CALCULATE(COUNTROWS(uber_trips), uber_trips[trip_status] = "Cancelled")
+Completed Revenue = CALCULATE(SUM(uber_trips[fare_amount]), uber_trips[trip_status] = "Completed")
+Average Fare = DIVIDE([Completed Revenue], [Completed Trips], 0)
+Cancellation Rate = DIVIDE([Cancelled Trips], [Total Trips], 0)
+Average Distance KM = CALCULATE(AVERAGE(uber_trips[distance_km]), uber_trips[trip_status] = "Completed")

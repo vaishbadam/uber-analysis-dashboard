@@ -1,0 +1,1001 @@
+trip_id,trip_datetime,city,vehicle_type,distance_km,duration_minutes,fare_amount,payment_type,trip_status
+TRIP00001,2025-05-14 13:51:00,Hyderabad,Uber Comfort,10.0,74,297.99,Card,Completed
+TRIP00002,2025-03-05 12:52:00,Delhi,Uber Comfort,27.7,45,686.03,Cash,Completed
+TRIP00003,2025-05-22 01:08:00,Bengaluru,UberXL,5.7,73,179.63,UPI,Completed
+TRIP00004,2025-05-19 03:56:00,Delhi,UberX,10.6,15,216.37,Cash,Completed
+TRIP00005,2025-06-24 13:52:00,Mumbai,Uber Comfort,1.6,52,107.36,Card,Completed
+TRIP00006,2025-05-03 11:37:00,Bengaluru,Uber Black,8.4,76,317.7,UPI,Completed
+TRIP00007,2025-01-15 08:04:00,Bengaluru,UberXL,24.2,76,529.45,UPI,Completed
+TRIP00008,2025-06-18 09:58:00,Mumbai,UberXL,11.3,78,287.29,UPI,Completed
+TRIP00009,2025-01-03 01:48:00,Hyderabad,UberX,15.5,39,282.8,Cash,Cancelled
+TRIP00010,2025-03-21 08:04:00,Bengaluru,Uber Black,1.6,77,120.34,Wallet,Completed
+TRIP00011,2025-05-05 23:37:00,Hyderabad,UberXL,7.1,37,232.36,Cash,Completed
+TRIP00012,2025-01-13 17:19:00,Delhi,Uber Comfort,26.1,11,619.69,Card,Completed
+TRIP00013,2025-06-26 09:53:00,Bengaluru,Uber Black,15.9,74,549.33,Cash,Completed
+TRIP00014,2025-05-17 08:36:00,Delhi,Uber Comfort,2.5,67,128.12,Cash,Completed
+TRIP00015,2025-05-22 13:33:00,Mumbai,UberX,31.0,32,483.89,Cash,Completed
+TRIP00016,2025-04-04 19:01:00,Bengaluru,Uber Black,2.7,47,184.08,Cash,Cancelled
+TRIP00017,2025-06-06 10:23:00,Hyderabad,UberXL,10.4,50,261.79,Card,Completed
+TRIP00018,2025-05-14 00:12:00,Bengaluru,UberXL,14.9,62,373.72,Wallet,Cancelled
+TRIP00019,2025-04-26 00:18:00,Mumbai,UberX,26.6,64,429.33,Cash,Completed
+TRIP00020,2025-01-14 08:06:00,Mumbai,UberX,1.9,65,107.77,Cash,Completed
+TRIP00021,2025-01-26 00:29:00,Hyderabad,UberXL,27.9,8,620.38,Wallet,Completed
+TRIP00022,2025-01-15 23:34:00,Pune,Uber Comfort,9.4,49,302.91,Wallet,Completed
+TRIP00023,2025-04-14 00:33:00,Mumbai,Uber Comfort,3.5,9,152.72,UPI,Completed
+TRIP00024,2025-03-24 03:21:00,Mumbai,UberXL,29.6,41,626.17,Cash,Completed
+TRIP00025,2025-01-19 21:26:00,Pune,UberXL,16.0,21,352.89,Cash,Completed
+TRIP00026,2025-03-17 02:27:00,Bengaluru,Uber Black,25.2,82,890.81,Cash,Completed
+TRIP00027,2025-02-12 18:34:00,Delhi,Uber Black,25.9,41,925.98,Card,Cancelled
+TRIP00028,2025-06-07 07:10:00,Pune,UberXL,25.1,59,547.47,Wallet,Completed
+TRIP00029,2025-05-09 04:18:00,Hyderabad,Uber Black,8.8,29,340.81,UPI,Cancelled
+TRIP00030,2025-05-07 02:27:00,Hyderabad,Uber Black,8.6,14,370.71,UPI,Completed
+TRIP00031,2025-03-28 14:20:00,Mumbai,UberXL,24.0,44,515.92,Cash,Completed
+TRIP00032,2025-04-22 03:52:00,Mumbai,Uber Comfort,8.4,32,255.2,Wallet,Completed
+TRIP00033,2025-04-07 08:05:00,Pune,UberXL,28.3,6,574.99,Card,Completed
+TRIP00034,2025-04-01 21:41:00,Bengaluru,Uber Black,19.9,43,701.01,Wallet,Completed
+TRIP00035,2025-02-24 06:13:00,Bengaluru,UberXL,8.1,53,193.54,UPI,Completed
+TRIP00036,2025-05-09 04:37:00,Delhi,Uber Black,26.2,16,881.93,Wallet,Completed
+TRIP00037,2025-02-28 21:25:00,Delhi,Uber Comfort,27.4,35,659.03,Cash,Completed
+TRIP00038,2025-02-14 15:00:00,Bengaluru,Uber Black,28.1,66,940.67,Wallet,Completed
+TRIP00039,2025-01-08 08:30:00,Mumbai,UberXL,9.0,9,261.71,Wallet,Completed
+TRIP00040,2025-01-14 02:57:00,Pune,Uber Comfort,17.5,53,453.63,Card,Completed
+TRIP00041,2025-06-15 00:45:00,Mumbai,UberX,22.8,40,373.35,Wallet,Completed
+TRIP00042,2025-02-24 16:06:00,Delhi,Uber Comfort,15.8,47,434.79,UPI,Completed
+TRIP00043,2025-02-26 00:38:00,Hyderabad,UberX,11.8,24,255.55,Card,Completed
+TRIP00044,2025-01-11 22:25:00,Delhi,Uber Black,5.5,30,246.6,Card,Cancelled
+TRIP00045,2025-06-23 08:01:00,Mumbai,UberX,25.0,22,415.94,UPI,Cancelled
+TRIP00046,2025-03-19 19:21:00,Hyderabad,Uber Black,3.7,5,194.63,UPI,Completed
+TRIP00047,2025-05-18 10:47:00,Delhi,UberX,28.0,16,461.72,UPI,Completed
+TRIP00048,2025-06-05 03:46:00,Hyderabad,UberXL,24.6,14,546.42,Cash,Completed
+TRIP00049,2025-05-27 21:12:00,Delhi,Uber Black,25.6,18,907.17,Card,Completed
+TRIP00050,2025-05-06 16:26:00,Delhi,Uber Comfort,18.9,77,483.4,Cash,Completed
+TRIP00051,2025-02-26 10:53:00,Bengaluru,Uber Comfort,15.6,32,418.52,Wallet,Completed
+TRIP00052,2025-02-23 14:27:00,Bengaluru,Uber Black,20.1,30,740.63,Card,Completed
+TRIP00053,2025-03-08 01:56:00,Pune,Uber Comfort,26.7,54,668.3,Card,Completed
+TRIP00054,2025-01-07 20:34:00,Bengaluru,Uber Comfort,22.7,46,587.12,UPI,Cancelled
+TRIP00055,2025-05-30 19:42:00,Delhi,UberXL,26.6,78,569.17,Card,Completed
+TRIP00056,2025-02-02 00:57:00,Hyderabad,UberXL,23.3,80,478.17,Cash,Completed
+TRIP00057,2025-04-08 12:42:00,Hyderabad,UberX,9.7,30,179.95,Wallet,Completed
+TRIP00058,2025-03-25 04:30:00,Delhi,Uber Black,22.7,38,807.6,Wallet,Completed
+TRIP00059,2025-01-23 05:06:00,Pune,UberXL,10.7,38,271.94,UPI,Completed
+TRIP00060,2025-03-24 14:16:00,Pune,UberX,15.0,39,293.69,Cash,Completed
+TRIP00061,2025-02-24 03:02:00,Pune,UberX,6.8,46,144.98,Cash,Completed
+TRIP00062,2025-02-11 18:38:00,Delhi,Uber Black,29.6,9,1028.5,Wallet,Completed
+TRIP00063,2025-04-17 10:33:00,Mumbai,UberX,1.8,13,100.79,Wallet,Completed
+TRIP00064,2025-06-17 01:09:00,Mumbai,UberXL,26.0,25,588.41,UPI,Completed
+TRIP00065,2025-05-06 07:36:00,Delhi,Uber Comfort,21.1,85,563.47,Cash,Completed
+TRIP00066,2025-02-13 18:38:00,Pune,Uber Comfort,15.4,44,414.91,UPI,Completed
+TRIP00067,2025-02-04 10:02:00,Hyderabad,Uber Comfort,25.4,15,617.36,Cash,Completed
+TRIP00068,2025-01-23 11:10:00,Delhi,Uber Black,10.8,22,433.54,Cash,Completed
+TRIP00069,2025-06-05 07:51:00,Bengaluru,UberX,25.4,75,449.28,Card,Completed
+TRIP00070,2025-04-16 18:15:00,Mumbai,Uber Comfort,17.5,48,449.22,UPI,Completed
+TRIP00071,2025-03-12 02:46:00,Hyderabad,Uber Comfort,29.1,54,727.1,Cash,Completed
+TRIP00072,2025-04-15 21:21:00,Mumbai,UberX,16.0,20,298.89,UPI,Completed
+TRIP00073,2025-05-11 11:44:00,Delhi,UberXL,2.0,8,105.29,Card,Completed
+TRIP00074,2025-04-11 20:46:00,Mumbai,UberXL,24.3,82,538.57,UPI,Completed
+TRIP00075,2025-05-10 09:36:00,Hyderabad,UberX,1.2,85,104.46,Cash,Cancelled
+TRIP00076,2025-05-22 04:43:00,Mumbai,Uber Comfort,26.1,83,659.17,Card,Completed
+TRIP00077,2025-02-21 09:32:00,Mumbai,Uber Comfort,18.4,32,473.11,Wallet,Completed
+TRIP00078,2025-01-25 08:49:00,Delhi,Uber Comfort,31.6,75,762.98,Cash,Cancelled
+TRIP00079,2025-06-07 04:19:00,Mumbai,UberXL,15.2,83,365.96,Card,Completed
+TRIP00080,2025-02-12 02:03:00,Hyderabad,UberXL,12.5,41,304.5,Card,Completed
+TRIP00081,2025-04-21 17:28:00,Pune,UberXL,4.1,47,144.88,Card,Completed
+TRIP00082,2025-05-13 13:29:00,Bengaluru,UberX,4.6,39,120.53,Cash,Completed
+TRIP00083,2025-06-24 18:38:00,Bengaluru,UberX,26.8,32,423.35,UPI,Completed
+TRIP00084,2025-05-17 21:09:00,Mumbai,Uber Comfort,28.7,16,707.17,Wallet,Completed
+TRIP00085,2025-04-18 10:37:00,Mumbai,UberXL,8.5,39,258.51,Cash,Completed
+TRIP00086,2025-02-19 19:25:00,Pune,Uber Comfort,7.9,7,221.48,UPI,Completed
+TRIP00087,2025-06-23 09:29:00,Pune,Uber Black,9.5,25,353.2,UPI,Completed
+TRIP00088,2025-05-27 18:26:00,Bengaluru,UberXL,11.1,66,307.21,Cash,Completed
+TRIP00089,2025-02-19 21:13:00,Hyderabad,UberX,28.0,59,447.42,Cash,Completed
+TRIP00090,2025-02-02 16:09:00,Delhi,UberX,30.1,49,513.04,Card,Completed
+TRIP00091,2025-03-07 10:05:00,Delhi,Uber Comfort,12.5,32,330.95,Wallet,Completed
+TRIP00092,2025-01-09 01:10:00,Pune,UberX,29.4,78,450.9,Wallet,Completed
+TRIP00093,2025-06-29 05:37:00,Delhi,Uber Comfort,12.0,9,300.67,Cash,Completed
+TRIP00094,2025-01-07 21:20:00,Delhi,UberX,6.3,69,172.64,Wallet,Completed
+TRIP00095,2025-06-05 07:03:00,Pune,UberXL,1.8,85,69.66,Cash,Completed
+TRIP00096,2025-05-28 02:21:00,Delhi,Uber Comfort,26.7,8,685.21,Cash,Completed
+TRIP00097,2025-02-14 04:54:00,Mumbai,UberX,16.9,48,324.02,Cash,Completed
+TRIP00098,2025-03-13 18:31:00,Bengaluru,UberXL,18.0,32,393.05,Cash,Completed
+TRIP00099,2025-04-19 14:31:00,Pune,UberX,20.7,26,371.37,UPI,Completed
+TRIP00100,2025-03-16 03:43:00,Bengaluru,UberXL,29.4,7,649.42,Cash,Completed
+TRIP00101,2025-02-05 05:23:00,Mumbai,UberX,10.5,85,230.39,Card,Completed
+TRIP00102,2025-06-13 08:36:00,Hyderabad,UberXL,17.1,36,392.94,UPI,Completed
+TRIP00103,2025-04-02 20:31:00,Hyderabad,UberXL,2.8,68,145.02,Wallet,Completed
+TRIP00104,2025-03-09 01:05:00,Pune,Uber Black,6.5,44,246.89,Wallet,Completed
+TRIP00105,2025-02-23 23:05:00,Mumbai,Uber Black,30.1,45,999.2,Wallet,Completed
+TRIP00106,2025-06-15 17:49:00,Mumbai,Uber Comfort,31.7,54,772.12,Card,Completed
+TRIP00107,2025-02-10 08:47:00,Bengaluru,UberXL,8.0,69,207.66,UPI,Completed
+TRIP00108,2025-01-22 02:21:00,Bengaluru,UberXL,11.5,42,280.94,Cash,Completed
+TRIP00109,2025-04-08 19:49:00,Pune,Uber Black,1.0,67,96.97,UPI,Completed
+TRIP00110,2025-04-13 15:09:00,Bengaluru,Uber Comfort,15.8,11,441.92,Cash,Completed
+TRIP00111,2025-06-15 20:34:00,Mumbai,UberX,3.7,60,145.88,Cash,Completed
+TRIP00112,2025-03-12 12:54:00,Pune,UberXL,17.7,33,411.32,Wallet,Completed
+TRIP00113,2025-02-08 20:59:00,Mumbai,UberXL,22.2,30,460.58,Cash,Completed
+TRIP00114,2025-03-20 20:57:00,Hyderabad,Uber Comfort,7.8,63,266.04,Cash,Completed
+TRIP00115,2025-05-28 12:28:00,Delhi,UberXL,7.9,45,217.33,Cash,Completed
+TRIP00116,2025-01-04 08:52:00,Delhi,Uber Black,28.1,43,984.54,Cash,Completed
+TRIP00117,2025-03-15 07:41:00,Pune,Uber Comfort,27.6,29,647.7,UPI,Cancelled
+TRIP00118,2025-05-28 21:29:00,Mumbai,UberXL,16.8,60,412.28,Card,Completed
+TRIP00119,2025-03-22 03:01:00,Mumbai,UberXL,15.3,36,355.15,Wallet,Completed
+TRIP00120,2025-05-08 15:07:00,Mumbai,UberXL,2.6,15,90.32,Wallet,Completed
+TRIP00121,2025-04-29 02:37:00,Pune,Uber Comfort,15.5,83,414.82,UPI,Cancelled
+TRIP00122,2025-03-08 15:06:00,Hyderabad,Uber Comfort,14.4,58,369.04,Card,Completed
+TRIP00123,2025-06-10 09:59:00,Delhi,UberX,5.2,62,142.71,Wallet,Cancelled
+TRIP00124,2025-01-02 21:10:00,Mumbai,UberXL,11.3,38,292.59,Cash,Completed
+TRIP00125,2025-05-02 13:52:00,Pune,Uber Black,6.1,7,293.55,Card,Completed
+TRIP00126,2025-04-16 15:58:00,Bengaluru,Uber Comfort,30.8,39,741.74,Wallet,Completed
+TRIP00127,2025-03-07 10:04:00,Mumbai,UberXL,26.0,73,544.24,Wallet,Completed
+TRIP00128,2025-06-01 19:19:00,Delhi,UberX,31.7,71,541.11,Card,Cancelled
+TRIP00129,2025-05-06 00:33:00,Delhi,UberX,13.4,5,246.64,Cash,Completed
+TRIP00130,2025-01-07 07:41:00,Hyderabad,Uber Comfort,1.6,67,97.76,Wallet,Completed
+TRIP00131,2025-05-25 13:43:00,Bengaluru,UberX,10.3,35,179.34,UPI,Completed
+TRIP00132,2025-04-04 22:26:00,Delhi,Uber Black,10.0,12,398.78,Card,Completed
+TRIP00133,2025-03-15 07:14:00,Delhi,UberXL,26.6,18,544.38,Wallet,Completed
+TRIP00134,2025-01-04 12:51:00,Hyderabad,Uber Black,25.7,41,876.35,Card,Completed
+TRIP00135,2025-05-20 18:13:00,Delhi,UberX,4.3,15,155.9,Cash,Completed
+TRIP00136,2025-02-19 13:24:00,Pune,UberX,2.0,10,89.92,Card,Completed
+TRIP00137,2025-05-22 18:23:00,Delhi,Uber Comfort,7.8,25,220.69,Wallet,Completed
+TRIP00138,2025-01-24 15:46:00,Bengaluru,UberXL,13.3,66,341.56,Cash,Completed
+TRIP00139,2025-04-03 07:06:00,Hyderabad,Uber Comfort,10.0,73,257.26,Wallet,Completed
+TRIP00140,2025-05-16 13:52:00,Bengaluru,Uber Comfort,10.8,64,298.88,Card,Completed
+TRIP00141,2025-05-25 00:50:00,Bengaluru,Uber Black,8.5,18,317.29,Wallet,Completed
+TRIP00142,2025-06-29 07:54:00,Bengaluru,Uber Black,20.4,84,693.13,Wallet,Completed
+TRIP00143,2025-03-02 09:54:00,Delhi,Uber Comfort,15.6,57,428.15,Cash,Completed
+TRIP00144,2025-05-23 06:48:00,Delhi,UberX,8.4,54,198.89,UPI,Completed
+TRIP00145,2025-01-05 07:37:00,Delhi,UberX,12.3,75,240.34,Wallet,Completed
+TRIP00146,2025-02-20 07:50:00,Delhi,Uber Black,11.6,53,455.53,UPI,Completed
+TRIP00147,2025-03-21 00:33:00,Bengaluru,UberXL,8.9,72,220.31,Wallet,Completed
+TRIP00148,2025-03-11 23:26:00,Pune,UberXL,29.1,8,638.13,Cash,Completed
+TRIP00149,2025-02-07 13:51:00,Hyderabad,UberXL,28.7,22,613.16,Wallet,Completed
+TRIP00150,2025-01-05 11:56:00,Delhi,Uber Comfort,23.7,44,589.89,Cash,Completed
+TRIP00151,2025-06-11 18:09:00,Mumbai,Uber Comfort,15.1,27,398.79,Wallet,Completed
+TRIP00152,2025-01-22 01:09:00,Hyderabad,UberX,28.7,39,471.27,Cash,Completed
+TRIP00153,2025-04-23 16:52:00,Mumbai,Uber Black,12.5,27,458.31,Card,Completed
+TRIP00154,2025-04-03 23:48:00,Delhi,UberX,12.3,21,231.31,UPI,Completed
+TRIP00155,2025-02-25 06:11:00,Bengaluru,UberX,25.1,25,430.75,Cash,Completed
+TRIP00156,2025-05-12 21:22:00,Mumbai,UberXL,20.5,71,447.9,Cash,Completed
+TRIP00157,2025-06-08 10:47:00,Pune,Uber Black,12.8,84,467.23,UPI,Completed
+TRIP00158,2025-05-06 07:06:00,Pune,UberXL,13.7,18,300.28,Card,Completed
+TRIP00159,2025-02-06 13:13:00,Bengaluru,UberXL,11.7,7,275.39,Cash,Completed
+TRIP00160,2025-01-03 10:15:00,Delhi,Uber Black,16.9,5,615.09,Wallet,Cancelled
+TRIP00161,2025-04-12 00:04:00,Pune,Uber Comfort,8.1,30,259.45,Card,Completed
+TRIP00162,2025-06-14 14:30:00,Hyderabad,UberXL,24.5,83,502.9,Card,Cancelled
+TRIP00163,2025-06-27 03:41:00,Pune,Uber Comfort,14.4,67,411.93,Wallet,Cancelled
+TRIP00164,2025-02-08 11:54:00,Pune,UberX,18.1,55,320.36,Card,Completed
+TRIP00165,2025-02-17 15:05:00,Hyderabad,Uber Comfort,27.4,59,676.45,Cash,Completed
+TRIP00166,2025-05-25 16:46:00,Hyderabad,UberXL,31.2,10,639.25,Cash,Completed
+TRIP00167,2025-04-25 18:49:00,Mumbai,UberXL,15.0,34,384.04,Card,Completed
+TRIP00168,2025-04-04 11:41:00,Mumbai,Uber Black,16.2,72,583.47,Card,Completed
+TRIP00169,2025-05-01 06:42:00,Mumbai,Uber Black,12.9,59,460.75,Card,Completed
+TRIP00170,2025-05-25 23:42:00,Bengaluru,UberXL,4.5,35,166.77,Wallet,Completed
+TRIP00171,2025-02-08 05:47:00,Bengaluru,UberXL,28.0,85,622.63,Wallet,Completed
+TRIP00172,2025-01-04 21:29:00,Pune,Uber Comfort,5.0,83,162.02,Cash,Completed
+TRIP00173,2025-01-01 23:48:00,Bengaluru,UberX,8.4,36,205.74,Card,Completed
+TRIP00174,2025-01-12 01:20:00,Delhi,UberX,22.8,51,370.1,Cash,Completed
+TRIP00175,2025-02-13 23:12:00,Delhi,UberX,10.1,34,187.55,Wallet,Completed
+TRIP00176,2025-05-04 23:07:00,Hyderabad,Uber Black,8.0,34,336.48,Wallet,Completed
+TRIP00177,2025-01-04 14:45:00,Bengaluru,Uber Black,26.1,5,888.63,Wallet,Completed
+TRIP00178,2025-03-25 20:33:00,Mumbai,Uber Black,19.2,78,657.23,Card,Completed
+TRIP00179,2025-04-29 13:02:00,Bengaluru,UberXL,3.0,47,94.76,Cash,Completed
+TRIP00180,2025-01-13 19:46:00,Delhi,UberXL,11.9,65,316.53,Wallet,Completed
+TRIP00181,2025-05-30 03:32:00,Mumbai,UberX,6.5,11,133.89,Wallet,Completed
+TRIP00182,2025-06-21 13:05:00,Delhi,Uber Comfort,6.5,8,239.02,Cash,Completed
+TRIP00183,2025-03-07 04:34:00,Mumbai,Uber Black,30.2,59,1012.72,Cash,Cancelled
+TRIP00184,2025-05-22 06:02:00,Bengaluru,Uber Black,31.0,44,1075.16,Card,Completed
+TRIP00185,2025-03-04 08:16:00,Mumbai,UberX,7.7,53,161.3,UPI,Completed
+TRIP00186,2025-01-24 19:53:00,Mumbai,Uber Comfort,21.5,43,533.25,Cash,Completed
+TRIP00187,2025-02-17 20:45:00,Hyderabad,Uber Comfort,3.6,41,115.49,Cash,Completed
+TRIP00188,2025-06-26 04:38:00,Hyderabad,UberX,1.1,65,53.25,Cash,Completed
+TRIP00189,2025-01-26 23:06:00,Delhi,UberX,6.4,84,139.9,Cash,Completed
+TRIP00190,2025-01-12 20:53:00,Hyderabad,Uber Black,8.7,49,339.06,Card,Completed
+TRIP00191,2025-01-29 23:14:00,Bengaluru,Uber Black,17.4,76,604.17,Card,Completed
+TRIP00192,2025-02-17 20:41:00,Delhi,UberXL,27.2,8,586.6,Wallet,Completed
+TRIP00193,2025-05-18 10:59:00,Delhi,UberX,29.1,79,461.59,Wallet,Completed
+TRIP00194,2025-01-13 19:05:00,Mumbai,Uber Black,25.1,43,841.92,Card,Completed
+TRIP00195,2025-01-28 09:53:00,Hyderabad,UberXL,7.8,52,233.01,UPI,Completed
+TRIP00196,2025-02-26 02:03:00,Hyderabad,UberXL,30.5,54,665.04,Card,Completed
+TRIP00197,2025-04-29 23:58:00,Mumbai,Uber Comfort,12.6,16,368.95,Cash,Completed
+TRIP00198,2025-04-14 09:22:00,Pune,UberXL,6.8,60,215.03,UPI,Completed
+TRIP00199,2025-05-14 03:46:00,Delhi,Uber Black,10.4,49,412.58,Card,Completed
+TRIP00200,2025-01-19 05:24:00,Hyderabad,UberX,28.1,40,473.81,Card,Completed
+TRIP00201,2025-05-14 18:44:00,Delhi,UberXL,1.1,55,68.89,Cash,Completed
+TRIP00202,2025-06-24 21:19:00,Hyderabad,UberX,9.6,24,181.7,Card,Completed
+TRIP00203,2025-02-09 03:42:00,Bengaluru,UberX,9.2,25,189.69,Card,Completed
+TRIP00204,2025-05-18 19:01:00,Hyderabad,Uber Black,6.6,56,292.87,UPI,Completed
+TRIP00205,2025-06-17 17:37:00,Pune,Uber Comfort,7.6,11,249.48,Cash,Completed
+TRIP00206,2025-05-05 08:44:00,Pune,UberX,16.5,60,306.45,Wallet,Completed
+TRIP00207,2025-03-03 04:07:00,Hyderabad,Uber Comfort,26.3,67,645.91,UPI,Completed
+TRIP00208,2025-05-15 09:35:00,Mumbai,Uber Black,11.2,66,426.63,Cash,Completed
+TRIP00209,2025-05-12 11:13:00,Delhi,UberXL,29.7,48,660.9,Cash,Completed
+TRIP00210,2025-02-07 18:19:00,Delhi,Uber Comfort,7.3,50,195.82,Card,Completed
+TRIP00211,2025-03-31 06:25:00,Bengaluru,Uber Comfort,8.5,9,234.22,UPI,Completed
+TRIP00212,2025-06-05 02:15:00,Pune,UberX,12.3,79,270.52,Card,Completed
+TRIP00213,2025-03-19 13:26:00,Mumbai,Uber Comfort,7.2,9,238.07,Wallet,Completed
+TRIP00214,2025-04-04 05:30:00,Delhi,UberXL,26.8,36,568.06,Cash,Cancelled
+TRIP00215,2025-05-02 18:19:00,Delhi,Uber Black,9.2,65,356.73,UPI,Completed
+TRIP00216,2025-06-24 07:37:00,Mumbai,Uber Black,4.1,7,184.24,Card,Completed
+TRIP00217,2025-06-14 05:43:00,Pune,Uber Comfort,30.3,26,745.99,Card,Completed
+TRIP00218,2025-01-06 17:44:00,Delhi,UberX,18.3,48,324.09,UPI,Completed
+TRIP00219,2025-04-19 21:04:00,Hyderabad,Uber Comfort,9.9,45,277.82,UPI,Completed
+TRIP00220,2025-04-16 15:24:00,Mumbai,Uber Comfort,21.2,31,530.41,UPI,Completed
+TRIP00221,2025-03-09 20:17:00,Mumbai,UberX,9.3,80,199.11,Cash,Completed
+TRIP00222,2025-01-22 01:13:00,Hyderabad,UberX,13.0,33,224.63,Cash,Completed
+TRIP00223,2025-02-16 03:04:00,Hyderabad,Uber Comfort,21.3,47,517.4,Cash,Completed
+TRIP00224,2025-02-08 15:25:00,Hyderabad,Uber Black,30.5,83,1060.01,Cash,Completed
+TRIP00225,2025-03-11 10:06:00,Delhi,UberX,3.6,33,126.64,Wallet,Completed
+TRIP00226,2025-01-04 11:32:00,Bengaluru,UberXL,20.6,71,450.67,UPI,Completed
+TRIP00227,2025-05-25 11:29:00,Mumbai,UberXL,19.6,79,461.05,Card,Completed
+TRIP00228,2025-02-07 21:15:00,Bengaluru,Uber Comfort,11.1,5,310.35,Wallet,Completed
+TRIP00229,2025-02-26 07:15:00,Hyderabad,Uber Comfort,10.7,19,272.93,Card,Completed
+TRIP00230,2025-01-03 13:41:00,Delhi,Uber Black,29.8,10,988.64,Cash,Completed
+TRIP00231,2025-01-22 23:26:00,Mumbai,Uber Comfort,23.9,61,607.48,Wallet,Completed
+TRIP00232,2025-05-24 21:50:00,Bengaluru,UberX,2.4,72,72.95,Card,Completed
+TRIP00233,2025-06-06 16:41:00,Delhi,Uber Comfort,31.8,11,788.7,Card,Completed
+TRIP00234,2025-03-17 20:26:00,Bengaluru,UberXL,17.3,57,382.46,UPI,Completed
+TRIP00235,2025-05-29 04:34:00,Delhi,Uber Black,10.4,84,391.56,Wallet,Completed
+TRIP00236,2025-02-09 04:18:00,Delhi,Uber Black,16.4,45,583.26,UPI,Completed
+TRIP00237,2025-02-11 21:04:00,Mumbai,UberXL,18.8,56,402.48,Cash,Completed
+TRIP00238,2025-01-10 13:43:00,Pune,Uber Black,7.6,69,309.44,Wallet,Completed
+TRIP00239,2025-03-13 15:17:00,Delhi,UberXL,12.2,77,305.41,Card,Cancelled
+TRIP00240,2025-04-08 02:07:00,Mumbai,Uber Black,28.9,14,1018.61,Wallet,Completed
+TRIP00241,2025-04-19 23:48:00,Delhi,Uber Comfort,29.0,72,700.79,Wallet,Completed
+TRIP00242,2025-06-23 18:56:00,Bengaluru,Uber Black,20.4,74,694.65,UPI,Completed
+TRIP00243,2025-01-03 15:10:00,Pune,Uber Black,17.0,42,590.09,Cash,Completed
+TRIP00244,2025-04-27 00:47:00,Hyderabad,UberXL,31.8,5,665.26,Wallet,Cancelled
+TRIP00245,2025-04-23 02:42:00,Mumbai,UberX,20.9,81,366.01,UPI,Completed
+TRIP00246,2025-01-31 21:00:00,Bengaluru,UberXL,16.5,80,360.76,UPI,Completed
+TRIP00247,2025-03-27 05:47:00,Mumbai,UberXL,21.7,35,458.21,Cash,Completed
+TRIP00248,2025-06-08 07:37:00,Delhi,Uber Comfort,19.4,61,470.22,Card,Completed
+TRIP00249,2025-02-28 18:44:00,Hyderabad,UberX,24.3,64,394.55,Cash,Completed
+TRIP00250,2025-06-13 17:51:00,Hyderabad,UberX,2.5,50,81.88,Card,Completed
+TRIP00251,2025-04-12 07:54:00,Mumbai,Uber Comfort,9.1,70,254.4,UPI,Completed
+TRIP00252,2025-06-11 06:38:00,Bengaluru,Uber Comfort,19.3,6,475.18,Wallet,Completed
+TRIP00253,2025-03-08 04:52:00,Mumbai,UberXL,31.1,66,661.42,UPI,Completed
+TRIP00254,2025-02-22 05:26:00,Delhi,Uber Comfort,29.1,39,703.79,Wallet,Completed
+TRIP00255,2025-01-20 09:21:00,Bengaluru,Uber Black,2.1,38,130.82,Card,Completed
+TRIP00256,2025-01-20 06:30:00,Delhi,UberX,9.3,47,203.98,UPI,Completed
+TRIP00257,2025-06-22 00:46:00,Delhi,UberXL,6.9,71,186.2,UPI,Completed
+TRIP00258,2025-01-06 23:07:00,Bengaluru,Uber Black,18.1,83,630.6,Cash,Completed
+TRIP00259,2025-02-26 06:24:00,Hyderabad,UberXL,9.3,5,251.54,UPI,Completed
+TRIP00260,2025-04-18 11:16:00,Delhi,UberXL,26.4,75,563.91,Cash,Completed
+TRIP00261,2025-05-28 14:38:00,Pune,UberXL,22.8,33,514.36,Cash,Completed
+TRIP00262,2025-05-23 07:28:00,Pune,Uber Comfort,24.6,33,601.48,UPI,Completed
+TRIP00263,2025-01-09 22:22:00,Bengaluru,Uber Comfort,22.0,7,549.89,Cash,Completed
+TRIP00264,2025-05-08 17:51:00,Mumbai,Uber Comfort,14.4,63,387.98,Wallet,Completed
+TRIP00265,2025-01-19 13:04:00,Mumbai,UberX,28.1,47,481.42,Wallet,Completed
+TRIP00266,2025-02-13 02:50:00,Delhi,UberXL,22.7,45,510.88,Wallet,Completed
+TRIP00267,2025-05-27 14:43:00,Bengaluru,UberX,21.2,33,374.08,Wallet,Completed
+TRIP00268,2025-06-17 15:04:00,Pune,UberX,31.4,66,520.25,Card,Completed
+TRIP00269,2025-03-19 06:00:00,Mumbai,UberXL,27.0,21,569.51,Cash,Completed
+TRIP00270,2025-01-26 16:28:00,Bengaluru,Uber Comfort,5.7,84,222.27,Wallet,Completed
+TRIP00271,2025-06-13 14:32:00,Mumbai,Uber Comfort,8.3,30,223.47,Cash,Completed
+TRIP00272,2025-01-21 13:03:00,Hyderabad,UberXL,17.1,55,419.45,Wallet,Completed
+TRIP00273,2025-05-27 04:28:00,Delhi,Uber Comfort,30.0,28,705.19,Card,Completed
+TRIP00274,2025-05-28 08:47:00,Bengaluru,UberX,9.2,55,185.54,Card,Completed
+TRIP00275,2025-03-17 06:46:00,Delhi,Uber Comfort,26.0,71,655.71,Card,Completed
+TRIP00276,2025-04-29 17:34:00,Pune,UberX,18.0,44,325.18,Card,Completed
+TRIP00277,2025-06-07 09:35:00,Hyderabad,UberX,23.4,33,408.45,Wallet,Completed
+TRIP00278,2025-05-28 19:48:00,Mumbai,UberXL,10.3,39,287.13,UPI,Completed
+TRIP00279,2025-06-02 11:38:00,Bengaluru,Uber Comfort,29.3,20,686.98,Wallet,Completed
+TRIP00280,2025-04-12 19:12:00,Hyderabad,UberXL,18.1,41,429.89,Card,Completed
+TRIP00281,2025-04-27 14:00:00,Pune,UberXL,11.6,8,303.52,Card,Completed
+TRIP00282,2025-06-09 20:46:00,Bengaluru,Uber Comfort,19.6,30,506.4,Wallet,Completed
+TRIP00283,2025-06-15 20:03:00,Delhi,UberX,5.9,79,174.84,Card,Completed
+TRIP00284,2025-04-11 01:42:00,Pune,UberXL,25.3,26,539.43,Cash,Completed
+TRIP00285,2025-04-25 12:34:00,Mumbai,Uber Black,8.0,20,291.13,Card,Completed
+TRIP00286,2025-04-05 09:15:00,Delhi,Uber Comfort,2.7,61,118.51,UPI,Completed
+TRIP00287,2025-06-03 09:01:00,Hyderabad,UberXL,19.2,77,463.53,Card,Completed
+TRIP00288,2025-02-01 06:24:00,Pune,Uber Black,23.2,40,788.21,Card,Completed
+TRIP00289,2025-02-13 07:11:00,Pune,UberXL,26.3,17,587.3,Wallet,Completed
+TRIP00290,2025-01-11 16:18:00,Hyderabad,UberX,19.4,5,331.12,UPI,Completed
+TRIP00291,2025-03-17 00:22:00,Bengaluru,Uber Black,6.6,18,264.09,Card,Completed
+TRIP00292,2025-02-05 09:24:00,Delhi,UberX,1.0,61,104.38,Card,Completed
+TRIP00293,2025-01-20 10:33:00,Pune,UberX,16.7,44,314.49,Cash,Completed
+TRIP00294,2025-06-28 06:07:00,Bengaluru,UberXL,26.1,74,571.55,Card,Completed
+TRIP00295,2025-03-06 17:43:00,Pune,UberXL,11.2,20,281.41,Wallet,Completed
+TRIP00296,2025-05-28 02:48:00,Pune,UberX,28.0,50,484.81,UPI,Completed
+TRIP00297,2025-05-09 04:39:00,Pune,Uber Comfort,26.5,19,641.79,Wallet,Completed
+TRIP00298,2025-02-10 16:01:00,Hyderabad,Uber Black,12.8,61,448.67,Wallet,Completed
+TRIP00299,2025-04-11 02:54:00,Pune,Uber Comfort,22.1,28,544.69,Card,Completed
+TRIP00300,2025-05-24 03:30:00,Mumbai,UberX,25.4,24,439.99,Card,Completed
+TRIP00301,2025-03-16 22:28:00,Bengaluru,UberXL,5.7,51,192.94,Wallet,Completed
+TRIP00302,2025-02-07 17:35:00,Hyderabad,Uber Black,5.3,63,222.35,Wallet,Completed
+TRIP00303,2025-05-22 18:18:00,Mumbai,UberXL,8.8,49,264.41,Cash,Completed
+TRIP00304,2025-04-02 23:07:00,Mumbai,UberXL,16.0,85,389.23,Card,Completed
+TRIP00305,2025-04-27 05:00:00,Mumbai,UberXL,5.1,59,159.78,Wallet,Completed
+TRIP00306,2025-04-30 03:11:00,Pune,Uber Comfort,30.1,79,706.22,Wallet,Completed
+TRIP00307,2025-02-23 05:46:00,Bengaluru,UberXL,23.0,65,501.96,Wallet,Completed
+TRIP00308,2025-02-14 01:16:00,Bengaluru,Uber Comfort,20.2,38,505.16,UPI,Completed
+TRIP00309,2025-01-10 23:31:00,Mumbai,UberX,26.2,50,414.99,Wallet,Completed
+TRIP00310,2025-01-09 16:29:00,Pune,Uber Comfort,1.5,78,85.94,Wallet,Completed
+TRIP00311,2025-01-26 15:04:00,Pune,UberX,4.0,48,142.89,Wallet,Completed
+TRIP00312,2025-05-09 18:30:00,Delhi,UberXL,21.0,82,494.57,UPI,Completed
+TRIP00313,2025-01-27 20:49:00,Bengaluru,UberXL,3.6,79,155.58,Wallet,Completed
+TRIP00314,2025-04-04 03:29:00,Pune,UberXL,6.1,30,184.62,Wallet,Completed
+TRIP00315,2025-01-25 01:31:00,Delhi,UberX,8.6,53,167.66,Wallet,Completed
+TRIP00316,2025-02-11 07:40:00,Hyderabad,UberXL,26.5,47,576.98,Wallet,Completed
+TRIP00317,2025-04-17 04:27:00,Pune,Uber Black,11.7,69,437.1,Wallet,Completed
+TRIP00318,2025-01-31 02:28:00,Hyderabad,Uber Black,14.1,46,534.95,Wallet,Completed
+TRIP00319,2025-02-08 04:57:00,Bengaluru,UberXL,26.3,64,598.96,UPI,Completed
+TRIP00320,2025-02-04 09:00:00,Hyderabad,Uber Comfort,22.4,64,590.7,UPI,Completed
+TRIP00321,2025-04-30 16:30:00,Pune,Uber Black,29.6,80,1025.89,UPI,Completed
+TRIP00322,2025-05-11 04:56:00,Hyderabad,Uber Black,10.5,73,417.5,Wallet,Completed
+TRIP00323,2025-02-28 09:39:00,Delhi,Uber Black,4.7,77,205.09,Card,Completed
+TRIP00324,2025-06-06 14:53:00,Pune,UberX,21.5,67,338.17,Cash,Completed
+TRIP00325,2025-02-28 12:39:00,Bengaluru,UberX,31.3,15,507.2,UPI,Completed
+TRIP00326,2025-03-21 02:08:00,Hyderabad,UberX,22.9,45,372.73,UPI,Completed
+TRIP00327,2025-03-25 22:47:00,Pune,UberXL,14.2,83,327.79,UPI,Completed
+TRIP00328,2025-02-26 11:14:00,Pune,Uber Black,4.4,39,227.57,UPI,Completed
+TRIP00329,2025-04-22 18:26:00,Mumbai,Uber Black,10.8,72,411.51,Wallet,Completed
+TRIP00330,2025-01-20 22:12:00,Delhi,Uber Black,27.1,70,950.31,Cash,Completed
+TRIP00331,2025-05-31 16:46:00,Delhi,Uber Comfort,3.4,51,173.55,UPI,Completed
+TRIP00332,2025-05-15 17:48:00,Hyderabad,UberXL,13.4,20,300.27,UPI,Completed
+TRIP00333,2025-05-02 07:58:00,Bengaluru,Uber Comfort,26.1,13,615.16,Cash,Completed
+TRIP00334,2025-04-11 04:39:00,Delhi,Uber Black,23.4,13,834.24,Cash,Completed
+TRIP00335,2025-06-05 22:40:00,Bengaluru,Uber Black,14.8,72,524.09,Cash,Completed
+TRIP00336,2025-01-29 12:37:00,Mumbai,UberX,24.7,32,387.06,UPI,Completed
+TRIP00337,2025-05-10 11:52:00,Bengaluru,UberXL,28.2,10,583.6,Card,Completed
+TRIP00338,2025-03-12 02:59:00,Bengaluru,Uber Black,18.0,67,618.41,UPI,Cancelled
+TRIP00339,2025-05-01 17:03:00,Delhi,Uber Black,16.1,43,589.55,Card,Completed
+TRIP00340,2025-05-10 15:45:00,Hyderabad,Uber Black,29.4,53,1018.92,Card,Completed
+TRIP00341,2025-03-31 07:20:00,Hyderabad,UberXL,23.1,84,501.65,Wallet,Completed
+TRIP00342,2025-01-14 10:52:00,Pune,Uber Comfort,6.5,28,181.94,UPI,Completed
+TRIP00343,2025-03-14 03:20:00,Bengaluru,Uber Black,16.2,29,594.55,Cash,Completed
+TRIP00344,2025-06-02 21:21:00,Mumbai,Uber Black,19.5,43,692.89,Wallet,Completed
+TRIP00345,2025-02-03 11:55:00,Delhi,UberXL,17.3,38,385.59,Card,Completed
+TRIP00346,2025-05-12 01:04:00,Hyderabad,Uber Black,19.0,55,677.55,Card,Completed
+TRIP00347,2025-04-28 22:55:00,Delhi,UberXL,16.5,29,409.25,Card,Completed
+TRIP00348,2025-04-23 23:42:00,Hyderabad,UberXL,13.3,16,321.09,Cash,Completed
+TRIP00349,2025-05-29 03:13:00,Bengaluru,UberXL,19.3,18,425.99,Cash,Completed
+TRIP00350,2025-03-07 03:14:00,Mumbai,Uber Black,28.2,41,969.34,Card,Completed
+TRIP00351,2025-06-07 23:16:00,Delhi,Uber Black,8.2,33,341.13,Cash,Completed
+TRIP00352,2025-01-26 23:09:00,Mumbai,Uber Comfort,13.9,32,354.23,Wallet,Completed
+TRIP00353,2025-05-07 18:31:00,Bengaluru,UberXL,13.3,24,330.28,Wallet,Completed
+TRIP00354,2025-04-28 11:35:00,Bengaluru,UberX,25.4,26,435.69,UPI,Completed
+TRIP00355,2025-04-28 01:16:00,Pune,UberXL,3.3,23,161.89,Card,Completed
+TRIP00356,2025-03-18 20:19:00,Hyderabad,Uber Black,13.2,75,487.59,UPI,Completed
+TRIP00357,2025-05-20 15:46:00,Bengaluru,UberX,1.3,74,56.87,Card,Completed
+TRIP00358,2025-06-18 06:40:00,Mumbai,Uber Black,18.1,82,638.23,Card,Completed
+TRIP00359,2025-05-19 08:58:00,Mumbai,UberX,17.1,30,297.64,Wallet,Completed
+TRIP00360,2025-05-17 04:42:00,Mumbai,Uber Comfort,4.7,11,141.94,Wallet,Completed
+TRIP00361,2025-04-21 14:42:00,Bengaluru,Uber Comfort,14.2,55,356.62,Cash,Completed
+TRIP00362,2025-05-21 10:59:00,Bengaluru,UberXL,21.2,65,490.32,Wallet,Completed
+TRIP00363,2025-03-01 16:43:00,Mumbai,Uber Comfort,12.9,10,322.34,Wallet,Completed
+TRIP00364,2025-05-04 07:13:00,Pune,Uber Comfort,5.9,73,217.37,UPI,Completed
+TRIP00365,2025-04-20 13:17:00,Bengaluru,UberXL,22.1,16,479.43,Card,Completed
+TRIP00366,2025-01-28 22:14:00,Bengaluru,UberXL,6.4,64,161.09,UPI,Completed
+TRIP00367,2025-03-24 21:58:00,Bengaluru,UberX,25.7,29,432.26,Cash,Completed
+TRIP00368,2025-05-06 07:42:00,Bengaluru,Uber Black,25.8,6,900.55,Card,Completed
+TRIP00369,2025-01-16 12:58:00,Mumbai,UberX,3.7,76,100.94,Cash,Completed
+TRIP00370,2025-05-26 15:05:00,Mumbai,UberX,31.4,60,528.27,Wallet,Completed
+TRIP00371,2025-01-31 03:57:00,Mumbai,Uber Black,13.5,47,469.44,Card,Completed
+TRIP00372,2025-01-29 09:49:00,Hyderabad,UberX,25.5,39,450.98,Cash,Completed
+TRIP00373,2025-04-25 15:43:00,Pune,UberX,2.6,31,124.55,Card,Completed
+TRIP00374,2025-02-08 01:09:00,Delhi,Uber Comfort,6.4,70,202.0,Cash,Completed
+TRIP00375,2025-01-16 20:50:00,Delhi,Uber Comfort,20.2,20,529.17,Cash,Completed
+TRIP00376,2025-04-24 20:31:00,Hyderabad,Uber Black,17.4,34,639.86,UPI,Completed
+TRIP00377,2025-02-23 09:52:00,Mumbai,Uber Black,18.1,82,626.27,Cash,Completed
+TRIP00378,2025-04-22 20:37:00,Delhi,Uber Black,31.2,65,1052.97,Wallet,Completed
+TRIP00379,2025-01-23 05:04:00,Hyderabad,Uber Black,24.6,71,863.01,Cash,Completed
+TRIP00380,2025-04-05 04:36:00,Hyderabad,UberX,8.7,66,198.13,Cash,Completed
+TRIP00381,2025-01-14 05:50:00,Bengaluru,Uber Comfort,1.4,29,103.28,Wallet,Completed
+TRIP00382,2025-02-12 13:38:00,Delhi,UberX,16.2,46,326.07,Cash,Completed
+TRIP00383,2025-06-25 00:37:00,Delhi,UberXL,28.3,16,597.83,Wallet,Completed
+TRIP00384,2025-02-22 19:13:00,Mumbai,Uber Comfort,4.3,84,142.37,Wallet,Completed
+TRIP00385,2025-05-15 12:37:00,Bengaluru,Uber Comfort,2.3,82,118.84,Cash,Completed
+TRIP00386,2025-03-28 23:58:00,Bengaluru,Uber Black,5.8,22,230.38,Wallet,Completed
+TRIP00387,2025-04-28 03:49:00,Mumbai,UberX,30.8,59,513.37,Card,Completed
+TRIP00388,2025-05-03 03:58:00,Mumbai,Uber Comfort,27.4,76,681.89,Card,Completed
+TRIP00389,2025-05-19 06:48:00,Hyderabad,Uber Comfort,29.3,7,732.84,Card,Completed
+TRIP00390,2025-06-05 06:07:00,Pune,UberXL,31.4,54,632.15,UPI,Completed
+TRIP00391,2025-06-11 11:15:00,Pune,UberX,15.8,43,272.58,UPI,Completed
+TRIP00392,2025-06-12 02:40:00,Bengaluru,Uber Comfort,26.4,11,655.75,Card,Completed
+TRIP00393,2025-06-01 11:24:00,Hyderabad,UberXL,7.0,60,169.59,Wallet,Completed
+TRIP00394,2025-06-05 03:27:00,Delhi,Uber Black,13.0,70,486.48,Card,Completed
+TRIP00395,2025-03-27 19:45:00,Hyderabad,Uber Black,10.2,45,362.18,Wallet,Completed
+TRIP00396,2025-06-11 09:22:00,Hyderabad,Uber Comfort,18.5,56,500.5,Cash,Completed
+TRIP00397,2025-05-15 22:05:00,Bengaluru,UberX,12.5,28,259.98,UPI,Completed
+TRIP00398,2025-03-05 16:39:00,Bengaluru,UberX,18.7,18,337.45,Cash,Completed
+TRIP00399,2025-04-08 05:31:00,Delhi,UberXL,13.8,21,318.78,Card,Completed
+TRIP00400,2025-01-13 14:38:00,Mumbai,UberX,14.8,56,267.13,Wallet,Completed
+TRIP00401,2025-02-18 20:21:00,Hyderabad,Uber Black,20.7,52,699.89,Cash,Completed
+TRIP00402,2025-04-04 14:09:00,Hyderabad,Uber Black,19.3,66,690.34,UPI,Cancelled
+TRIP00403,2025-06-27 09:07:00,Pune,Uber Black,28.4,22,948.09,Card,Completed
+TRIP00404,2025-06-20 19:25:00,Mumbai,UberXL,25.1,78,521.9,UPI,Completed
+TRIP00405,2025-04-13 10:20:00,Hyderabad,Uber Comfort,6.7,28,231.2,Card,Completed
+TRIP00406,2025-01-12 15:13:00,Mumbai,UberXL,10.8,10,282.87,Cash,Completed
+TRIP00407,2025-02-08 04:41:00,Hyderabad,Uber Comfort,29.8,40,755.35,Card,Cancelled
+TRIP00408,2025-01-01 21:12:00,Bengaluru,UberX,22.6,13,367.55,UPI,Completed
+TRIP00409,2025-04-22 03:14:00,Pune,UberX,27.9,69,451.79,Cash,Completed
+TRIP00410,2025-02-12 16:22:00,Pune,Uber Comfort,5.2,79,181.56,Cash,Completed
+TRIP00411,2025-05-02 18:11:00,Bengaluru,UberX,13.7,14,277.47,Card,Completed
+TRIP00412,2025-03-14 12:58:00,Mumbai,Uber Black,7.5,22,277.92,Wallet,Completed
+TRIP00413,2025-06-23 12:36:00,Mumbai,UberXL,22.7,7,494.42,Wallet,Completed
+TRIP00414,2025-04-12 00:13:00,Delhi,Uber Comfort,10.5,47,275.01,Card,Completed
+TRIP00415,2025-06-05 09:56:00,Hyderabad,Uber Black,5.9,74,261.38,Cash,Completed
+TRIP00416,2025-04-22 07:01:00,Delhi,Uber Comfort,3.8,36,150.9,Card,Completed
+TRIP00417,2025-02-18 06:43:00,Pune,UberX,1.1,36,89.49,Card,Completed
+TRIP00418,2025-04-27 14:28:00,Bengaluru,Uber Black,8.4,34,349.37,Cash,Completed
+TRIP00419,2025-03-26 19:01:00,Pune,UberXL,18.0,55,414.99,UPI,Completed
+TRIP00420,2025-04-04 18:44:00,Bengaluru,UberXL,4.9,12,184.31,Cash,Completed
+TRIP00421,2025-02-18 23:08:00,Hyderabad,UberX,6.3,10,157.1,UPI,Completed
+TRIP00422,2025-03-04 22:39:00,Pune,UberX,6.3,25,171.72,Cash,Completed
+TRIP00423,2025-04-22 13:08:00,Hyderabad,UberX,12.4,11,208.99,UPI,Completed
+TRIP00424,2025-04-02 23:16:00,Pune,UberXL,2.2,47,79.45,Card,Completed
+TRIP00425,2025-06-07 07:49:00,Mumbai,UberXL,10.3,67,235.32,UPI,Completed
+TRIP00426,2025-06-09 17:24:00,Mumbai,UberX,1.2,59,59.02,Wallet,Cancelled
+TRIP00427,2025-05-27 08:57:00,Delhi,Uber Black,9.6,83,397.45,Card,Completed
+TRIP00428,2025-03-11 20:46:00,Delhi,UberXL,27.1,57,551.63,UPI,Completed
+TRIP00429,2025-03-18 16:03:00,Pune,Uber Comfort,15.5,16,420.18,Cash,Completed
+TRIP00430,2025-02-24 13:15:00,Pune,Uber Black,11.1,12,393.2,Card,Completed
+TRIP00431,2025-05-22 03:39:00,Mumbai,UberX,3.2,27,137.68,Cash,Completed
+TRIP00432,2025-06-26 20:17:00,Delhi,UberX,31.4,60,516.33,Cash,Completed
+TRIP00433,2025-05-05 09:13:00,Delhi,Uber Comfort,23.2,12,570.76,UPI,Cancelled
+TRIP00434,2025-06-06 10:07:00,Hyderabad,UberX,31.4,44,488.69,UPI,Completed
+TRIP00435,2025-06-19 14:50:00,Pune,Uber Black,7.9,79,309.78,Cash,Completed
+TRIP00436,2025-02-24 00:44:00,Pune,UberX,4.4,24,116.88,UPI,Completed
+TRIP00437,2025-06-07 23:37:00,Mumbai,Uber Black,9.3,83,359.19,Cash,Completed
+TRIP00438,2025-06-13 20:16:00,Mumbai,Uber Comfort,10.3,14,283.14,Cash,Completed
+TRIP00439,2025-05-26 00:47:00,Delhi,Uber Black,20.4,71,742.23,Wallet,Completed
+TRIP00440,2025-04-28 14:13:00,Hyderabad,UberXL,18.2,47,404.69,Cash,Completed
+TRIP00441,2025-05-13 04:24:00,Bengaluru,Uber Black,6.7,29,295.16,Cash,Completed
+TRIP00442,2025-01-20 22:01:00,Mumbai,Uber Comfort,13.4,59,390.55,Card,Completed
+TRIP00443,2025-01-15 19:44:00,Bengaluru,UberXL,7.9,65,236.6,Cash,Completed
+TRIP00444,2025-04-06 09:36:00,Mumbai,Uber Comfort,23.2,55,568.01,UPI,Completed
+TRIP00445,2025-01-30 19:29:00,Bengaluru,UberX,4.4,61,156.27,Wallet,Completed
+TRIP00446,2025-04-01 06:28:00,Bengaluru,UberXL,14.1,61,367.61,Card,Completed
+TRIP00447,2025-06-15 01:03:00,Bengaluru,UberXL,30.9,85,639.8,Cash,Completed
+TRIP00448,2025-01-31 20:31:00,Bengaluru,Uber Black,6.1,39,234.25,Wallet,Completed
+TRIP00449,2025-01-21 20:27:00,Mumbai,UberXL,24.8,43,517.47,Wallet,Completed
+TRIP00450,2025-04-07 06:03:00,Mumbai,UberXL,11.4,76,293.02,Cash,Completed
+TRIP00451,2025-05-15 22:39:00,Bengaluru,UberXL,23.3,81,508.48,Wallet,Completed
+TRIP00452,2025-06-04 22:08:00,Mumbai,Uber Comfort,14.9,30,396.52,Wallet,Completed
+TRIP00453,2025-02-15 15:18:00,Hyderabad,Uber Comfort,9.7,46,297.83,Wallet,Completed
+TRIP00454,2025-03-03 20:47:00,Mumbai,Uber Black,19.8,10,709.23,Wallet,Completed
+TRIP00455,2025-04-15 00:01:00,Mumbai,UberX,14.1,34,253.6,UPI,Completed
+TRIP00456,2025-05-08 22:24:00,Hyderabad,Uber Comfort,9.6,31,255.03,UPI,Completed
+TRIP00457,2025-03-15 06:24:00,Bengaluru,UberX,6.2,82,177.21,Cash,Completed
+TRIP00458,2025-02-03 19:44:00,Mumbai,Uber Comfort,31.5,47,749.25,Cash,Completed
+TRIP00459,2025-01-05 06:53:00,Hyderabad,Uber Black,3.7,49,158.49,Wallet,Completed
+TRIP00460,2025-06-13 00:37:00,Pune,Uber Comfort,13.8,5,355.96,Wallet,Completed
+TRIP00461,2025-04-05 19:36:00,Bengaluru,Uber Comfort,7.1,5,211.19,UPI,Completed
+TRIP00462,2025-03-03 19:38:00,Delhi,Uber Black,15.7,84,567.28,UPI,Completed
+TRIP00463,2025-03-24 08:17:00,Pune,Uber Black,26.6,21,908.26,UPI,Completed
+TRIP00464,2025-06-20 07:50:00,Hyderabad,UberXL,1.4,28,109.63,Cash,Completed
+TRIP00465,2025-04-05 12:50:00,Delhi,UberXL,15.6,77,363.5,Card,Completed
+TRIP00466,2025-01-15 08:54:00,Pune,UberXL,13.9,13,302.97,Card,Completed
+TRIP00467,2025-06-29 12:20:00,Mumbai,Uber Black,19.6,30,690.64,Wallet,Completed
+TRIP00468,2025-03-19 17:33:00,Delhi,UberX,11.4,6,254.06,UPI,Completed
+TRIP00469,2025-06-18 18:41:00,Mumbai,Uber Black,25.9,65,878.6,Card,Completed
+TRIP00470,2025-04-06 10:12:00,Bengaluru,UberX,31.5,51,499.8,Cash,Completed
+TRIP00471,2025-01-20 02:21:00,Hyderabad,UberXL,14.3,76,361.13,Wallet,Completed
+TRIP00472,2025-03-02 20:03:00,Hyderabad,Uber Black,31.8,80,1086.54,UPI,Completed
+TRIP00473,2025-05-13 21:16:00,Hyderabad,Uber Comfort,6.3,24,208.22,Card,Completed
+TRIP00474,2025-05-08 00:19:00,Pune,UberXL,27.1,68,561.08,UPI,Completed
+TRIP00475,2025-05-12 06:59:00,Hyderabad,UberXL,5.8,16,174.34,Wallet,Completed
+TRIP00476,2025-05-29 06:45:00,Pune,Uber Black,30.1,6,1057.46,UPI,Completed
+TRIP00477,2025-05-23 06:47:00,Pune,Uber Black,27.3,70,926.52,Wallet,Completed
+TRIP00478,2025-05-15 23:36:00,Bengaluru,Uber Comfort,12.8,84,345.28,Card,Completed
+TRIP00479,2025-05-12 11:51:00,Hyderabad,Uber Comfort,16.0,41,395.28,UPI,Completed
+TRIP00480,2025-02-07 10:43:00,Pune,Uber Black,23.0,28,771.62,Cash,Completed
+TRIP00481,2025-01-03 01:52:00,Delhi,Uber Comfort,11.2,33,340.72,Card,Completed
+TRIP00482,2025-03-30 13:22:00,Delhi,Uber Black,20.3,29,711.6,Card,Completed
+TRIP00483,2025-04-30 07:47:00,Hyderabad,UberX,15.9,38,291.44,Card,Completed
+TRIP00484,2025-03-09 13:59:00,Delhi,UberXL,11.5,67,269.12,Cash,Completed
+TRIP00485,2025-01-05 03:10:00,Pune,Uber Comfort,5.6,71,197.78,Wallet,Completed
+TRIP00486,2025-01-12 09:11:00,Hyderabad,Uber Black,18.8,60,690.22,Card,Completed
+TRIP00487,2025-05-19 20:49:00,Mumbai,Uber Black,26.5,58,908.21,Card,Completed
+TRIP00488,2025-05-18 04:29:00,Hyderabad,UberX,10.3,24,241.97,Cash,Completed
+TRIP00489,2025-03-27 16:59:00,Mumbai,Uber Black,26.1,81,885.22,Wallet,Completed
+TRIP00490,2025-03-12 06:25:00,Pune,Uber Black,24.9,58,839.05,Cash,Completed
+TRIP00491,2025-02-09 19:34:00,Hyderabad,UberX,22.6,55,372.14,Wallet,Completed
+TRIP00492,2025-06-23 14:47:00,Delhi,Uber Comfort,7.6,83,232.51,UPI,Completed
+TRIP00493,2025-02-20 00:43:00,Mumbai,UberXL,11.0,44,274.83,UPI,Cancelled
+TRIP00494,2025-04-15 06:52:00,Delhi,UberX,27.7,70,429.6,Wallet,Completed
+TRIP00495,2025-04-09 01:22:00,Pune,Uber Black,29.2,55,1025.46,Cash,Cancelled
+TRIP00496,2025-05-18 07:51:00,Mumbai,UberXL,28.8,57,619.07,Cash,Completed
+TRIP00497,2025-02-03 13:45:00,Mumbai,UberXL,20.2,14,473.33,UPI,Completed
+TRIP00498,2025-01-31 20:36:00,Bengaluru,Uber Black,20.8,37,745.48,Wallet,Completed
+TRIP00499,2025-01-25 08:19:00,Pune,Uber Black,27.2,52,953.81,Wallet,Completed
+TRIP00500,2025-05-11 14:39:00,Pune,UberX,5.1,12,116.27,Wallet,Completed
+TRIP00501,2025-04-23 22:08:00,Pune,UberXL,23.4,48,529.54,UPI,Completed
+TRIP00502,2025-01-08 02:44:00,Pune,Uber Comfort,22.2,11,526.81,Cash,Completed
+TRIP00503,2025-02-02 05:40:00,Delhi,UberXL,14.7,50,355.99,Wallet,Completed
+TRIP00504,2025-03-27 22:31:00,Pune,UberX,18.7,42,344.11,Wallet,Completed
+TRIP00505,2025-02-02 03:59:00,Mumbai,Uber Comfort,29.7,16,737.43,Cash,Completed
+TRIP00506,2025-01-04 16:01:00,Delhi,UberX,21.8,57,380.58,UPI,Cancelled
+TRIP00507,2025-06-26 06:57:00,Mumbai,Uber Black,12.6,26,481.4,Cash,Completed
+TRIP00508,2025-02-01 10:49:00,Mumbai,Uber Comfort,26.0,54,634.03,Card,Completed
+TRIP00509,2025-04-18 05:10:00,Pune,Uber Black,13.6,66,511.48,Card,Completed
+TRIP00510,2025-03-10 14:21:00,Mumbai,Uber Comfort,21.5,80,530.88,UPI,Completed
+TRIP00511,2025-06-26 01:07:00,Pune,Uber Black,19.5,40,681.35,UPI,Completed
+TRIP00512,2025-03-07 12:40:00,Pune,UberX,15.5,9,302.66,Card,Completed
+TRIP00513,2025-06-28 04:08:00,Hyderabad,Uber Black,12.5,65,473.96,Wallet,Completed
+TRIP00514,2025-06-21 16:16:00,Bengaluru,Uber Comfort,2.6,27,103.66,UPI,Completed
+TRIP00515,2025-05-21 01:08:00,Pune,UberXL,24.3,9,522.48,Card,Completed
+TRIP00516,2025-03-19 06:50:00,Delhi,Uber Black,25.8,28,863.09,Card,Completed
+TRIP00517,2025-03-06 06:26:00,Bengaluru,UberXL,18.2,75,443.05,Wallet,Completed
+TRIP00518,2025-06-09 18:47:00,Hyderabad,UberXL,28.7,81,623.98,Wallet,Completed
+TRIP00519,2025-01-08 14:57:00,Mumbai,Uber Black,8.2,71,355.63,UPI,Completed
+TRIP00520,2025-02-21 05:00:00,Mumbai,Uber Comfort,23.9,77,623.79,Wallet,Completed
+TRIP00521,2025-05-01 17:37:00,Hyderabad,Uber Black,24.3,30,868.62,Card,Completed
+TRIP00522,2025-03-19 18:49:00,Pune,UberXL,12.1,39,298.1,Card,Completed
+TRIP00523,2025-01-21 23:50:00,Pune,UberXL,10.9,15,243.5,Wallet,Completed
+TRIP00524,2025-06-13 04:59:00,Bengaluru,Uber Black,16.5,43,610.51,Cash,Completed
+TRIP00525,2025-03-12 08:05:00,Pune,UberX,26.0,66,403.36,Card,Completed
+TRIP00526,2025-03-08 07:43:00,Pune,Uber Comfort,12.2,17,368.12,UPI,Completed
+TRIP00527,2025-02-12 07:56:00,Pune,Uber Comfort,24.0,16,619.88,Card,Completed
+TRIP00528,2025-06-25 07:06:00,Pune,UberX,7.2,16,190.98,Wallet,Completed
+TRIP00529,2025-06-10 03:06:00,Delhi,UberXL,14.6,29,316.61,Wallet,Completed
+TRIP00530,2025-01-16 23:33:00,Mumbai,Uber Black,12.4,30,442.74,UPI,Completed
+TRIP00531,2025-03-16 18:17:00,Mumbai,UberX,20.0,85,327.53,Wallet,Completed
+TRIP00532,2025-04-22 01:29:00,Bengaluru,Uber Black,17.2,48,594.94,Cash,Cancelled
+TRIP00533,2025-01-19 20:33:00,Delhi,Uber Comfort,8.7,47,240.51,Cash,Completed
+TRIP00534,2025-06-29 14:14:00,Mumbai,Uber Black,28.3,66,982.0,Wallet,Completed
+TRIP00535,2025-03-31 08:15:00,Mumbai,Uber Black,25.2,79,858.39,Cash,Completed
+TRIP00536,2025-01-09 09:20:00,Delhi,UberX,3.1,51,95.31,Cash,Completed
+TRIP00537,2025-01-29 08:07:00,Bengaluru,Uber Black,5.9,28,269.37,Card,Completed
+TRIP00538,2025-04-02 04:15:00,Pune,UberXL,13.2,34,286.91,Cash,Completed
+TRIP00539,2025-02-27 09:17:00,Mumbai,Uber Black,20.9,38,745.64,Wallet,Completed
+TRIP00540,2025-06-28 07:33:00,Pune,Uber Black,17.8,8,664.63,Wallet,Completed
+TRIP00541,2025-01-02 13:52:00,Mumbai,UberX,5.6,39,177.36,UPI,Completed
+TRIP00542,2025-05-25 15:06:00,Pune,UberXL,6.1,72,189.85,Cash,Completed
+TRIP00543,2025-02-25 01:18:00,Delhi,Uber Black,8.9,43,340.27,Card,Completed
+TRIP00544,2025-02-08 23:42:00,Delhi,Uber Comfort,2.6,20,127.26,Wallet,Completed
+TRIP00545,2025-02-10 00:21:00,Mumbai,UberX,14.5,16,296.25,Cash,Completed
+TRIP00546,2025-01-07 08:00:00,Bengaluru,Uber Comfort,25.4,52,642.82,UPI,Completed
+TRIP00547,2025-02-07 13:53:00,Bengaluru,Uber Black,8.4,77,359.45,Wallet,Completed
+TRIP00548,2025-02-10 06:04:00,Mumbai,UberX,23.3,47,394.16,Wallet,Completed
+TRIP00549,2025-01-17 07:35:00,Hyderabad,Uber Comfort,23.6,27,564.24,Wallet,Completed
+TRIP00550,2025-04-22 13:30:00,Delhi,Uber Black,28.7,44,970.06,UPI,Completed
+TRIP00551,2025-04-06 08:52:00,Pune,UberXL,7.5,73,233.44,UPI,Completed
+TRIP00552,2025-03-01 15:31:00,Hyderabad,Uber Black,26.9,67,935.74,Card,Completed
+TRIP00553,2025-06-24 01:31:00,Mumbai,UberXL,22.7,30,476.07,UPI,Completed
+TRIP00554,2025-01-30 04:06:00,Delhi,UberXL,28.0,25,616.44,Card,Completed
+TRIP00555,2025-03-22 19:03:00,Pune,UberXL,21.0,35,445.93,Cash,Completed
+TRIP00556,2025-06-10 00:34:00,Mumbai,Uber Comfort,16.1,27,434.15,Cash,Completed
+TRIP00557,2025-03-31 07:36:00,Pune,UberXL,16.2,34,367.22,UPI,Completed
+TRIP00558,2025-05-13 23:35:00,Hyderabad,Uber Comfort,2.6,54,96.15,Cash,Completed
+TRIP00559,2025-01-05 22:21:00,Mumbai,Uber Black,21.3,59,738.21,UPI,Completed
+TRIP00560,2025-01-30 16:22:00,Bengaluru,UberX,1.3,42,92.33,Cash,Completed
+TRIP00561,2025-03-07 16:08:00,Delhi,Uber Black,27.4,17,955.19,Wallet,Completed
+TRIP00562,2025-06-24 22:36:00,Hyderabad,UberX,16.2,43,269.93,Wallet,Completed
+TRIP00563,2025-03-23 20:34:00,Hyderabad,UberXL,18.7,48,405.85,Wallet,Completed
+TRIP00564,2025-01-12 02:47:00,Pune,UberXL,8.9,43,237.41,Card,Completed
+TRIP00565,2025-06-03 10:43:00,Mumbai,Uber Comfort,24.8,14,608.46,Card,Completed
+TRIP00566,2025-06-08 22:56:00,Mumbai,UberXL,3.2,63,110.36,Cash,Completed
+TRIP00567,2025-04-20 06:26:00,Hyderabad,UberXL,19.8,80,460.29,Wallet,Completed
+TRIP00568,2025-03-01 07:24:00,Delhi,Uber Comfort,23.3,53,587.36,UPI,Completed
+TRIP00569,2025-02-01 00:45:00,Pune,UberX,4.3,63,138.07,Card,Completed
+TRIP00570,2025-06-27 20:51:00,Bengaluru,Uber Comfort,25.2,85,650.29,Cash,Completed
+TRIP00571,2025-02-07 01:08:00,Hyderabad,UberX,6.6,61,134.59,Wallet,Completed
+TRIP00572,2025-04-22 11:10:00,Hyderabad,Uber Black,12.7,58,462.43,Wallet,Completed
+TRIP00573,2025-06-29 01:25:00,Bengaluru,UberX,15.3,58,291.88,Cash,Completed
+TRIP00574,2025-01-29 05:47:00,Pune,UberXL,8.9,7,229.22,Wallet,Completed
+TRIP00575,2025-06-19 14:08:00,Pune,UberXL,4.0,22,132.14,Card,Completed
+TRIP00576,2025-01-13 20:03:00,Pune,Uber Black,9.3,74,391.92,Cash,Completed
+TRIP00577,2025-02-22 11:50:00,Delhi,UberX,20.0,53,332.24,Cash,Completed
+TRIP00578,2025-05-21 08:38:00,Hyderabad,UberX,23.8,59,397.25,Card,Completed
+TRIP00579,2025-05-30 09:45:00,Pune,UberX,10.8,13,249.51,Card,Completed
+TRIP00580,2025-06-20 04:28:00,Mumbai,Uber Black,14.3,69,538.93,Cash,Completed
+TRIP00581,2025-04-21 04:42:00,Bengaluru,UberXL,18.7,58,418.28,Cash,Completed
+TRIP00582,2025-02-25 22:44:00,Pune,UberX,6.0,44,154.96,Card,Cancelled
+TRIP00583,2025-06-13 02:58:00,Bengaluru,Uber Black,24.8,64,878.82,Wallet,Completed
+TRIP00584,2025-03-30 20:58:00,Delhi,UberXL,17.1,57,365.86,UPI,Completed
+TRIP00585,2025-04-21 06:10:00,Mumbai,UberXL,7.4,43,234.9,Card,Completed
+TRIP00586,2025-04-16 05:19:00,Pune,UberXL,30.1,73,607.34,UPI,Completed
+TRIP00587,2025-05-30 07:10:00,Delhi,Uber Comfort,24.7,11,580.27,Wallet,Completed
+TRIP00588,2025-01-28 16:33:00,Bengaluru,UberXL,20.4,66,450.58,Cash,Completed
+TRIP00589,2025-05-14 16:39:00,Mumbai,Uber Black,17.6,24,655.66,Card,Completed
+TRIP00590,2025-01-06 23:14:00,Hyderabad,Uber Black,31.4,43,1040.14,Wallet,Completed
+TRIP00591,2025-02-07 06:33:00,Hyderabad,Uber Black,14.2,27,497.3,Card,Completed
+TRIP00592,2025-06-02 17:27:00,Delhi,UberX,1.4,57,117.1,Cash,Completed
+TRIP00593,2025-01-15 02:39:00,Mumbai,UberX,19.9,16,363.12,UPI,Completed
+TRIP00594,2025-02-14 19:12:00,Mumbai,UberX,9.3,46,180.73,UPI,Completed
+TRIP00595,2025-05-22 17:09:00,Pune,Uber Black,10.2,40,407.46,Cash,Cancelled
+TRIP00596,2025-05-16 08:46:00,Bengaluru,Uber Black,7.7,27,343.13,Card,Completed
+TRIP00597,2025-02-24 09:40:00,Delhi,Uber Black,10.1,82,391.6,Card,Completed
+TRIP00598,2025-05-16 18:57:00,Pune,Uber Comfort,25.2,46,619.84,UPI,Completed
+TRIP00599,2025-04-07 09:19:00,Mumbai,Uber Comfort,18.0,56,465.27,Wallet,Completed
+TRIP00600,2025-04-27 11:32:00,Delhi,Uber Comfort,23.8,67,591.19,Cash,Completed
+TRIP00601,2025-06-07 05:48:00,Delhi,Uber Black,25.0,65,875.88,UPI,Completed
+TRIP00602,2025-05-12 18:11:00,Pune,Uber Comfort,11.5,27,319.38,UPI,Completed
+TRIP00603,2025-05-28 03:18:00,Hyderabad,Uber Comfort,13.4,10,393.7,Cash,Cancelled
+TRIP00604,2025-01-16 22:42:00,Bengaluru,Uber Comfort,6.0,82,229.99,Wallet,Completed
+TRIP00605,2025-05-08 15:01:00,Delhi,UberXL,10.8,14,301.26,Wallet,Completed
+TRIP00606,2025-05-23 21:36:00,Delhi,UberX,20.9,12,382.87,Card,Completed
+TRIP00607,2025-03-04 01:31:00,Bengaluru,Uber Comfort,18.9,83,506.73,Wallet,Completed
+TRIP00608,2025-01-14 18:01:00,Delhi,Uber Black,7.8,68,305.04,Cash,Cancelled
+TRIP00609,2025-04-13 07:41:00,Delhi,Uber Black,16.0,57,574.97,Wallet,Completed
+TRIP00610,2025-04-28 04:15:00,Pune,Uber Black,15.6,9,589.16,Wallet,Completed
+TRIP00611,2025-01-06 22:39:00,Hyderabad,Uber Black,6.3,21,242.28,Card,Completed
+TRIP00612,2025-04-13 13:39:00,Pune,Uber Black,28.1,5,941.0,Wallet,Completed
+TRIP00613,2025-05-27 05:29:00,Bengaluru,UberX,9.7,27,221.19,Card,Completed
+TRIP00614,2025-06-07 15:42:00,Pune,Uber Comfort,31.5,58,776.14,Card,Completed
+TRIP00615,2025-06-27 00:09:00,Pune,Uber Black,21.4,15,730.23,Card,Completed
+TRIP00616,2025-04-12 08:49:00,Hyderabad,UberXL,22.4,11,524.67,Card,Cancelled
+TRIP00617,2025-02-13 13:07:00,Mumbai,Uber Black,6.9,62,272.32,Card,Completed
+TRIP00618,2025-04-23 20:17:00,Hyderabad,Uber Comfort,2.2,80,138.89,Cash,Completed
+TRIP00619,2025-01-04 20:37:00,Bengaluru,UberX,17.5,37,289.39,Cash,Completed
+TRIP00620,2025-06-05 16:31:00,Pune,Uber Black,28.4,46,949.06,Wallet,Cancelled
+TRIP00621,2025-03-05 09:41:00,Delhi,Uber Comfort,16.5,72,416.03,Wallet,Completed
+TRIP00622,2025-05-11 17:29:00,Bengaluru,UberX,22.0,24,397.0,Cash,Completed
+TRIP00623,2025-02-07 08:29:00,Pune,UberX,10.4,71,212.95,Cash,Completed
+TRIP00624,2025-03-19 11:17:00,Delhi,Uber Comfort,17.7,30,447.16,Cash,Completed
+TRIP00625,2025-05-14 17:21:00,Hyderabad,UberX,13.6,9,258.19,Card,Completed
+TRIP00626,2025-03-17 06:49:00,Mumbai,UberX,28.6,36,436.44,Cash,Completed
+TRIP00627,2025-02-16 15:47:00,Pune,Uber Black,14.2,62,546.49,Cash,Completed
+TRIP00628,2025-04-13 07:19:00,Delhi,UberX,21.7,64,371.56,Cash,Completed
+TRIP00629,2025-03-22 20:19:00,Delhi,Uber Comfort,29.6,36,721.55,Wallet,Completed
+TRIP00630,2025-02-11 03:22:00,Bengaluru,Uber Black,6.2,73,290.34,UPI,Completed
+TRIP00631,2025-04-11 12:07:00,Pune,UberX,11.0,46,191.55,Cash,Completed
+TRIP00632,2025-01-21 07:14:00,Bengaluru,UberX,9.9,62,192.37,Cash,Completed
+TRIP00633,2025-05-22 04:00:00,Delhi,Uber Black,28.9,37,988.83,Wallet,Completed
+TRIP00634,2025-01-06 18:15:00,Pune,UberXL,22.9,28,501.19,UPI,Completed
+TRIP00635,2025-06-26 18:40:00,Delhi,UberX,5.5,21,176.73,UPI,Completed
+TRIP00636,2025-05-12 16:25:00,Bengaluru,Uber Comfort,12.1,57,326.98,Cash,Completed
+TRIP00637,2025-05-25 09:56:00,Mumbai,UberX,31.8,78,515.91,Card,Completed
+TRIP00638,2025-06-21 12:59:00,Hyderabad,Uber Comfort,9.5,34,308.2,Wallet,Completed
+TRIP00639,2025-03-28 12:43:00,Mumbai,Uber Comfort,7.6,15,228.34,Cash,Completed
+TRIP00640,2025-01-29 00:50:00,Bengaluru,UberXL,8.2,40,234.88,Cash,Completed
+TRIP00641,2025-04-30 06:38:00,Bengaluru,Uber Comfort,27.6,78,698.56,Card,Completed
+TRIP00642,2025-05-15 07:37:00,Mumbai,Uber Comfort,30.2,35,744.19,Card,Completed
+TRIP00643,2025-01-02 14:29:00,Pune,UberX,27.1,5,456.72,Card,Completed
+TRIP00644,2025-02-21 18:13:00,Delhi,UberX,23.3,70,422.91,Wallet,Completed
+TRIP00645,2025-04-08 10:22:00,Bengaluru,UberX,19.0,65,350.19,UPI,Completed
+TRIP00646,2025-03-17 21:24:00,Pune,UberXL,17.5,54,395.02,Cash,Completed
+TRIP00647,2025-01-23 08:03:00,Hyderabad,Uber Black,4.0,32,188.61,Cash,Completed
+TRIP00648,2025-05-22 20:08:00,Mumbai,Uber Comfort,11.7,47,312.54,Wallet,Cancelled
+TRIP00649,2025-03-05 15:54:00,Delhi,Uber Black,22.9,24,778.33,Card,Completed
+TRIP00650,2025-04-16 23:30:00,Hyderabad,UberXL,22.8,44,474.92,Card,Completed
+TRIP00651,2025-05-12 01:13:00,Hyderabad,UberXL,2.9,40,152.2,Wallet,Completed
+TRIP00652,2025-01-31 11:22:00,Bengaluru,UberX,26.5,45,410.98,Wallet,Completed
+TRIP00653,2025-01-31 01:22:00,Pune,UberX,2.7,78,106.15,Wallet,Completed
+TRIP00654,2025-01-10 20:36:00,Mumbai,Uber Comfort,14.1,21,409.72,UPI,Completed
+TRIP00655,2025-01-07 15:54:00,Delhi,Uber Comfort,23.8,65,569.88,Card,Completed
+TRIP00656,2025-06-23 23:10:00,Mumbai,Uber Comfort,11.9,41,309.67,Cash,Completed
+TRIP00657,2025-01-17 20:40:00,Bengaluru,Uber Black,24.3,57,848.09,Card,Completed
+TRIP00658,2025-05-07 09:03:00,Mumbai,UberX,7.3,57,157.62,UPI,Completed
+TRIP00659,2025-04-09 13:24:00,Bengaluru,UberXL,10.9,44,251.64,Card,Completed
+TRIP00660,2025-04-30 14:27:00,Bengaluru,Uber Black,3.6,12,203.63,Card,Completed
+TRIP00661,2025-03-01 06:03:00,Delhi,UberX,16.0,35,263.16,Card,Completed
+TRIP00662,2025-05-17 04:04:00,Hyderabad,Uber Comfort,1.6,44,82.03,Cash,Completed
+TRIP00663,2025-03-12 16:08:00,Pune,Uber Comfort,14.5,73,405.38,UPI,Completed
+TRIP00664,2025-05-06 02:22:00,Delhi,Uber Black,12.8,21,450.17,Cash,Completed
+TRIP00665,2025-04-01 05:54:00,Mumbai,UberXL,31.4,34,678.62,UPI,Completed
+TRIP00666,2025-05-09 14:50:00,Pune,Uber Comfort,25.6,31,625.1,Wallet,Completed
+TRIP00667,2025-05-02 13:49:00,Delhi,Uber Comfort,24.5,21,623.56,UPI,Completed
+TRIP00668,2025-02-04 09:14:00,Hyderabad,UberX,7.0,23,159.8,Card,Completed
+TRIP00669,2025-04-19 03:26:00,Delhi,UberX,4.8,59,130.99,UPI,Completed
+TRIP00670,2025-01-02 17:34:00,Hyderabad,UberXL,4.1,51,135.5,Wallet,Completed
+TRIP00671,2025-04-25 08:50:00,Mumbai,Uber Comfort,12.1,73,330.59,Card,Completed
+TRIP00672,2025-02-03 00:04:00,Pune,UberX,2.1,58,93.66,UPI,Completed
+TRIP00673,2025-01-14 01:37:00,Pune,Uber Black,15.0,77,541.36,Wallet,Completed
+TRIP00674,2025-02-10 23:40:00,Pune,UberX,15.2,32,302.95,Wallet,Completed
+TRIP00675,2025-06-12 17:10:00,Delhi,UberXL,6.4,9,211.08,Cash,Completed
+TRIP00676,2025-05-30 13:20:00,Delhi,Uber Comfort,15.4,28,415.59,UPI,Completed
+TRIP00677,2025-01-18 07:04:00,Delhi,UberXL,23.7,60,486.55,UPI,Cancelled
+TRIP00678,2025-02-17 06:32:00,Hyderabad,UberX,26.9,47,458.83,Cash,Completed
+TRIP00679,2025-03-11 20:22:00,Bengaluru,Uber Comfort,1.5,47,126.94,Card,Completed
+TRIP00680,2025-04-09 23:43:00,Delhi,UberXL,21.5,37,458.26,UPI,Completed
+TRIP00681,2025-01-16 01:16:00,Pune,UberXL,6.9,85,208.4,Cash,Completed
+TRIP00682,2025-06-14 04:19:00,Hyderabad,UberXL,8.5,28,202.47,Card,Completed
+TRIP00683,2025-02-21 11:56:00,Hyderabad,Uber Black,16.2,29,593.34,Wallet,Cancelled
+TRIP00684,2025-03-08 18:17:00,Pune,Uber Comfort,20.6,27,497.14,UPI,Completed
+TRIP00685,2025-05-30 08:56:00,Hyderabad,Uber Black,1.0,6,114.16,Card,Completed
+TRIP00686,2025-06-24 21:47:00,Delhi,UberX,16.3,44,281.51,Card,Completed
+TRIP00687,2025-06-08 23:52:00,Bengaluru,UberXL,20.5,25,445.35,Card,Completed
+TRIP00688,2025-03-28 19:30:00,Mumbai,UberXL,7.4,39,195.21,Cash,Completed
+TRIP00689,2025-03-29 04:31:00,Hyderabad,UberX,17.6,81,322.21,Cash,Completed
+TRIP00690,2025-06-24 12:59:00,Delhi,Uber Black,5.3,45,253.3,Card,Completed
+TRIP00691,2025-01-31 01:06:00,Hyderabad,Uber Comfort,11.3,56,337.25,Card,Completed
+TRIP00692,2025-05-11 08:55:00,Delhi,Uber Black,13.9,38,524.4,Wallet,Completed
+TRIP00693,2025-01-21 07:33:00,Hyderabad,Uber Black,24.0,66,832.93,Wallet,Completed
+TRIP00694,2025-01-09 05:20:00,Hyderabad,UberXL,4.8,51,168.49,Card,Completed
+TRIP00695,2025-03-13 21:00:00,Bengaluru,Uber Black,20.1,32,679.92,Card,Completed
+TRIP00696,2025-03-13 09:35:00,Pune,UberX,20.4,35,371.81,Card,Completed
+TRIP00697,2025-04-17 02:25:00,Mumbai,Uber Comfort,25.0,11,635.95,Cash,Completed
+TRIP00698,2025-04-19 19:05:00,Mumbai,Uber Comfort,7.0,11,200.44,Card,Completed
+TRIP00699,2025-02-26 09:54:00,Bengaluru,Uber Black,14.8,33,548.51,Wallet,Completed
+TRIP00700,2025-02-12 14:47:00,Bengaluru,UberX,27.4,76,434.74,Card,Completed
+TRIP00701,2025-03-07 02:29:00,Bengaluru,Uber Comfort,3.3,35,140.65,UPI,Cancelled
+TRIP00702,2025-01-17 18:18:00,Hyderabad,UberX,19.5,59,338.16,Wallet,Cancelled
+TRIP00703,2025-06-22 02:08:00,Bengaluru,UberX,8.1,33,207.14,Wallet,Completed
+TRIP00704,2025-02-05 16:20:00,Delhi,UberXL,6.1,38,154.89,Cash,Completed
+TRIP00705,2025-05-16 11:06:00,Delhi,UberXL,11.9,76,278.36,Wallet,Completed
+TRIP00706,2025-02-11 17:01:00,Hyderabad,UberX,2.4,12,107.9,UPI,Completed
+TRIP00707,2025-03-18 04:09:00,Pune,UberX,18.4,8,331.24,Card,Completed
+TRIP00708,2025-05-31 00:50:00,Bengaluru,UberX,9.6,72,197.56,Card,Completed
+TRIP00709,2025-03-18 14:38:00,Bengaluru,Uber Comfort,12.4,57,318.53,Wallet,Completed
+TRIP00710,2025-01-09 03:05:00,Delhi,Uber Comfort,23.0,71,584.62,UPI,Completed
+TRIP00711,2025-03-12 07:15:00,Mumbai,UberX,15.6,33,294.91,Card,Completed
+TRIP00712,2025-04-09 00:44:00,Bengaluru,UberXL,6.7,9,179.75,Card,Completed
+TRIP00713,2025-01-25 11:56:00,Mumbai,Uber Black,5.9,31,261.07,Cash,Completed
+TRIP00714,2025-05-15 05:27:00,Pune,UberXL,20.2,6,464.47,Card,Cancelled
+TRIP00715,2025-05-26 09:21:00,Pune,Uber Comfort,4.3,6,142.24,Cash,Cancelled
+TRIP00716,2025-06-02 01:41:00,Hyderabad,Uber Black,21.6,70,757.91,Cash,Completed
+TRIP00717,2025-01-05 13:58:00,Mumbai,Uber Black,20.1,60,719.92,Wallet,Completed
+TRIP00718,2025-05-26 23:28:00,Hyderabad,Uber Black,27.1,80,913.11,Cash,Completed
+TRIP00719,2025-04-03 20:03:00,Delhi,Uber Comfort,2.7,5,138.3,UPI,Completed
+TRIP00720,2025-06-24 07:02:00,Hyderabad,UberXL,28.2,22,628.72,Cash,Completed
+TRIP00721,2025-06-09 19:05:00,Pune,Uber Black,21.0,11,708.58,UPI,Cancelled
+TRIP00722,2025-02-11 09:35:00,Hyderabad,Uber Black,25.4,51,892.39,Card,Completed
+TRIP00723,2025-01-23 17:42:00,Bengaluru,Uber Comfort,27.1,30,678.3,Wallet,Cancelled
+TRIP00724,2025-03-19 13:21:00,Hyderabad,Uber Comfort,30.2,25,752.82,Cash,Cancelled
+TRIP00725,2025-04-25 02:44:00,Hyderabad,Uber Comfort,19.0,66,461.05,UPI,Completed
+TRIP00726,2025-04-07 13:51:00,Pune,Uber Comfort,26.9,19,670.41,Wallet,Completed
+TRIP00727,2025-05-22 16:40:00,Pune,UberXL,6.7,77,187.41,Card,Completed
+TRIP00728,2025-06-29 11:28:00,Pune,UberX,31.7,15,538.69,Cash,Completed
+TRIP00729,2025-06-26 04:53:00,Bengaluru,Uber Black,30.8,18,1076.85,Wallet,Completed
+TRIP00730,2025-02-08 10:45:00,Pune,Uber Black,21.1,22,713.8,Wallet,Completed
+TRIP00731,2025-02-01 07:10:00,Bengaluru,Uber Black,11.2,13,430.03,UPI,Completed
+TRIP00732,2025-05-20 12:51:00,Hyderabad,Uber Comfort,17.3,33,419.96,Card,Cancelled
+TRIP00733,2025-06-16 05:51:00,Delhi,Uber Comfort,3.6,11,170.32,Cash,Completed
+TRIP00734,2025-05-05 00:28:00,Bengaluru,UberX,24.5,62,422.96,UPI,Completed
+TRIP00735,2025-02-19 07:10:00,Pune,Uber Black,2.8,32,130.5,Wallet,Completed
+TRIP00736,2025-02-24 23:15:00,Bengaluru,UberX,18.3,6,330.16,Wallet,Completed
+TRIP00737,2025-03-31 20:31:00,Pune,UberX,22.0,16,344.1,UPI,Completed
+TRIP00738,2025-06-05 08:08:00,Bengaluru,Uber Comfort,6.5,46,216.23,Cash,Completed
+TRIP00739,2025-03-09 01:29:00,Delhi,Uber Comfort,27.9,11,707.87,UPI,Completed
+TRIP00740,2025-06-28 08:23:00,Delhi,Uber Black,15.8,76,605.29,Cash,Completed
+TRIP00741,2025-02-08 10:07:00,Bengaluru,UberX,17.4,50,330.76,UPI,Completed
+TRIP00742,2025-02-01 19:48:00,Mumbai,Uber Comfort,12.8,83,323.61,Cash,Completed
+TRIP00743,2025-02-01 11:06:00,Pune,Uber Comfort,5.2,37,151.83,Wallet,Completed
+TRIP00744,2025-06-22 15:18:00,Delhi,UberXL,20.7,24,492.48,Card,Completed
+TRIP00745,2025-02-24 11:11:00,Bengaluru,Uber Comfort,2.5,44,136.76,UPI,Completed
+TRIP00746,2025-04-12 08:32:00,Delhi,Uber Black,24.7,81,881.99,UPI,Completed
+TRIP00747,2025-01-28 04:12:00,Bengaluru,UberXL,17.1,55,360.12,Cash,Completed
+TRIP00748,2025-02-22 01:03:00,Bengaluru,UberX,24.7,59,412.65,UPI,Cancelled
+TRIP00749,2025-02-12 23:20:00,Pune,UberXL,27.6,77,622.3,UPI,Completed
+TRIP00750,2025-05-30 16:23:00,Bengaluru,UberX,1.8,8,63.14,UPI,Completed
+TRIP00751,2025-04-23 17:21:00,Delhi,Uber Comfort,12.1,75,348.67,Cash,Completed
+TRIP00752,2025-06-27 10:38:00,Mumbai,Uber Black,22.5,27,788.59,Cash,Completed
+TRIP00753,2025-06-23 00:04:00,Mumbai,UberX,4.5,33,150.11,Card,Completed
+TRIP00754,2025-03-20 05:23:00,Bengaluru,Uber Comfort,6.6,75,214.6,Cash,Completed
+TRIP00755,2025-03-23 14:56:00,Mumbai,UberXL,18.1,32,438.32,Card,Completed
+TRIP00756,2025-02-09 18:15:00,Pune,UberX,5.1,74,147.13,Wallet,Completed
+TRIP00757,2025-06-16 21:16:00,Pune,UberXL,25.2,29,554.77,Card,Completed
+TRIP00758,2025-03-06 03:54:00,Pune,UberX,4.1,52,111.14,Card,Completed
+TRIP00759,2025-06-17 22:29:00,Mumbai,Uber Comfort,9.1,56,285.14,UPI,Cancelled
+TRIP00760,2025-02-26 07:15:00,Pune,UberX,18.6,53,355.87,Wallet,Completed
+TRIP00761,2025-01-23 03:12:00,Bengaluru,Uber Black,8.9,7,328.39,Card,Completed
+TRIP00762,2025-01-28 13:06:00,Hyderabad,UberXL,30.2,63,659.58,Card,Cancelled
+TRIP00763,2025-05-24 21:41:00,Pune,UberXL,18.6,26,445.51,Wallet,Completed
+TRIP00764,2025-02-13 06:12:00,Bengaluru,UberXL,27.3,63,614.39,UPI,Completed
+TRIP00765,2025-05-17 23:08:00,Mumbai,UberXL,10.2,54,266.01,Wallet,Completed
+TRIP00766,2025-05-12 09:57:00,Hyderabad,UberX,26.5,58,420.45,Cash,Completed
+TRIP00767,2025-05-05 04:22:00,Hyderabad,UberXL,16.4,47,403.42,UPI,Completed
+TRIP00768,2025-01-24 13:30:00,Bengaluru,UberX,23.0,50,371.07,Cash,Completed
+TRIP00769,2025-04-11 11:22:00,Bengaluru,Uber Black,27.8,21,964.61,Wallet,Completed
+TRIP00770,2025-05-11 17:23:00,Delhi,UberXL,18.5,55,420.21,UPI,Completed
+TRIP00771,2025-03-13 19:43:00,Hyderabad,UberXL,23.5,76,532.96,UPI,Completed
+TRIP00772,2025-04-17 23:30:00,Pune,UberX,2.7,38,92.36,UPI,Completed
+TRIP00773,2025-04-10 01:24:00,Pune,UberX,16.1,67,282.87,Card,Completed
+TRIP00774,2025-04-11 15:44:00,Bengaluru,UberXL,5.7,60,145.05,UPI,Completed
+TRIP00775,2025-01-13 19:17:00,Hyderabad,Uber Comfort,15.4,15,385.26,Cash,Completed
+TRIP00776,2025-05-01 20:02:00,Pune,UberX,27.4,50,463.37,Cash,Completed
+TRIP00777,2025-04-12 00:34:00,Bengaluru,Uber Comfort,30.7,24,727.79,Cash,Completed
+TRIP00778,2025-01-04 15:40:00,Mumbai,Uber Comfort,21.8,15,523.04,UPI,Completed
+TRIP00779,2025-02-07 19:48:00,Delhi,Uber Comfort,25.6,77,637.59,Wallet,Completed
+TRIP00780,2025-05-13 16:36:00,Delhi,UberX,29.3,60,460.1,Card,Completed
+TRIP00781,2025-02-07 07:24:00,Mumbai,Uber Comfort,29.0,6,718.67,Wallet,Completed
+TRIP00782,2025-02-25 02:06:00,Bengaluru,Uber Comfort,31.2,12,771.11,Cash,Completed
+TRIP00783,2025-04-03 17:39:00,Pune,Uber Comfort,26.0,24,607.06,Cash,Completed
+TRIP00784,2025-04-11 07:25:00,Delhi,UberXL,2.7,63,112.27,UPI,Completed
+TRIP00785,2025-05-21 05:01:00,Hyderabad,Uber Comfort,3.0,65,129.01,Cash,Completed
+TRIP00786,2025-02-26 23:27:00,Pune,Uber Comfort,12.6,69,318.97,Card,Completed
+TRIP00787,2025-06-12 16:24:00,Hyderabad,Uber Black,30.7,18,1018.84,Cash,Completed
+TRIP00788,2025-03-02 02:02:00,Hyderabad,Uber Black,18.2,66,678.74,Card,Completed
+TRIP00789,2025-01-02 05:06:00,Mumbai,Uber Comfort,15.8,17,437.76,UPI,Completed
+TRIP00790,2025-04-03 05:43:00,Bengaluru,Uber Comfort,31.3,22,741.67,UPI,Completed
+TRIP00791,2025-02-12 10:31:00,Hyderabad,Uber Black,27.5,17,945.59,UPI,Completed
+TRIP00792,2025-05-06 00:09:00,Bengaluru,UberX,2.6,18,87.98,UPI,Completed
+TRIP00793,2025-02-15 07:37:00,Mumbai,UberXL,25.8,8,557.41,Card,Completed
+TRIP00794,2025-05-01 09:03:00,Hyderabad,UberX,7.1,34,194.93,Cash,Completed
+TRIP00795,2025-03-29 10:51:00,Mumbai,Uber Black,2.7,69,128.39,Cash,Completed
+TRIP00796,2025-01-12 01:24:00,Pune,UberXL,2.6,68,142.0,Cash,Completed
+TRIP00797,2025-02-20 21:10:00,Delhi,UberX,8.2,28,189.5,Wallet,Completed
+TRIP00798,2025-05-28 15:35:00,Pune,Uber Comfort,30.5,61,758.74,Wallet,Completed
+TRIP00799,2025-04-21 08:34:00,Delhi,UberXL,18.8,51,441.87,Card,Completed
+TRIP00800,2025-06-08 02:36:00,Bengaluru,Uber Black,16.1,41,555.59,Card,Cancelled
+TRIP00801,2025-03-05 05:55:00,Mumbai,Uber Comfort,11.6,5,332.77,UPI,Completed
+TRIP00802,2025-05-02 17:11:00,Delhi,Uber Black,2.9,49,176.98,UPI,Completed
+TRIP00803,2025-01-14 17:55:00,Delhi,UberXL,26.6,82,564.84,Cash,Completed
+TRIP00804,2025-03-23 19:21:00,Delhi,Uber Black,25.4,51,879.17,Card,Completed
+TRIP00805,2025-01-23 08:25:00,Hyderabad,Uber Black,19.6,57,700.93,UPI,Completed
+TRIP00806,2025-01-01 13:12:00,Mumbai,UberX,30.8,68,512.29,UPI,Completed
+TRIP00807,2025-06-02 16:24:00,Bengaluru,Uber Comfort,28.2,10,684.99,Wallet,Completed
+TRIP00808,2025-06-29 14:52:00,Delhi,UberXL,11.3,27,256.54,Cash,Completed
+TRIP00809,2025-02-08 20:16:00,Pune,Uber Black,5.4,11,208.03,Card,Completed
+TRIP00810,2025-06-06 13:51:00,Delhi,UberXL,13.4,57,297.8,Card,Completed
+TRIP00811,2025-05-26 02:28:00,Delhi,Uber Black,5.2,65,223.35,Wallet,Cancelled
+TRIP00812,2025-03-22 11:30:00,Delhi,Uber Black,17.3,43,635.11,Card,Completed
+TRIP00813,2025-01-07 13:30:00,Mumbai,Uber Black,10.0,63,391.2,Cash,Completed
+TRIP00814,2025-03-17 11:56:00,Bengaluru,UberXL,23.2,38,483.43,Card,Completed
+TRIP00815,2025-03-15 17:34:00,Mumbai,Uber Comfort,21.0,45,520.25,Wallet,Completed
+TRIP00816,2025-05-25 16:16:00,Pune,Uber Comfort,16.8,26,415.14,UPI,Completed
+TRIP00817,2025-01-05 09:13:00,Delhi,UberXL,14.1,54,314.75,Cash,Completed
+TRIP00818,2025-02-28 22:25:00,Hyderabad,Uber Black,13.4,21,523.07,Card,Completed
+TRIP00819,2025-06-22 20:00:00,Pune,UberXL,13.3,85,321.77,Wallet,Completed
+TRIP00820,2025-04-09 21:15:00,Bengaluru,UberXL,24.0,36,523.19,Wallet,Completed
+TRIP00821,2025-06-10 23:23:00,Delhi,UberX,31.9,14,531.46,Card,Completed
+TRIP00822,2025-04-13 20:09:00,Mumbai,UberXL,17.5,83,423.37,Cash,Completed
+TRIP00823,2025-03-21 04:36:00,Mumbai,Uber Comfort,14.3,56,364.65,Cash,Cancelled
+TRIP00824,2025-02-24 08:43:00,Mumbai,Uber Comfort,15.6,80,413.33,Cash,Completed
+TRIP00825,2025-05-23 16:01:00,Hyderabad,UberXL,9.5,51,218.68,Cash,Completed
+TRIP00826,2025-03-09 16:14:00,Bengaluru,UberXL,3.7,62,120.62,Card,Completed
+TRIP00827,2025-03-25 15:20:00,Hyderabad,UberXL,11.9,73,261.26,Card,Completed
+TRIP00828,2025-06-05 11:43:00,Pune,UberX,9.3,38,208.25,Card,Completed
+TRIP00829,2025-01-09 07:58:00,Delhi,UberXL,3.5,65,158.98,UPI,Cancelled
+TRIP00830,2025-03-21 12:39:00,Hyderabad,Uber Black,17.1,9,638.04,Card,Completed
+TRIP00831,2025-01-15 11:18:00,Mumbai,Uber Comfort,13.5,6,333.77,Card,Completed
+TRIP00832,2025-06-10 04:59:00,Bengaluru,UberXL,22.1,5,455.16,Card,Completed
+TRIP00833,2025-02-14 05:30:00,Pune,UberX,2.2,37,96.01,Card,Completed
+TRIP00834,2025-02-26 21:18:00,Pune,Uber Comfort,15.4,58,435.65,Card,Completed
+TRIP00835,2025-05-24 13:02:00,Pune,UberX,18.3,10,318.85,UPI,Completed
+TRIP00836,2025-05-02 19:52:00,Delhi,UberX,13.5,60,228.11,Wallet,Cancelled
+TRIP00837,2025-06-07 06:23:00,Mumbai,UberX,13.8,82,277.64,Cash,Completed
+TRIP00838,2025-01-09 22:21:00,Mumbai,Uber Black,27.4,65,969.4,UPI,Completed
+TRIP00839,2025-05-25 09:46:00,Hyderabad,UberXL,1.4,64,99.57,Wallet,Completed
+TRIP00840,2025-04-29 05:23:00,Delhi,Uber Comfort,3.2,79,120.17,UPI,Completed
+TRIP00841,2025-05-28 23:27:00,Bengaluru,UberXL,31.0,21,660.89,Wallet,Completed
+TRIP00842,2025-03-12 15:10:00,Pune,Uber Black,20.7,41,722.27,Card,Completed
+TRIP00843,2025-02-25 03:05:00,Bengaluru,Uber Black,27.5,83,960.61,UPI,Completed
+TRIP00844,2025-03-28 03:39:00,Bengaluru,Uber Black,29.9,77,1033.25,UPI,Completed
+TRIP00845,2025-02-12 11:58:00,Hyderabad,UberX,19.1,54,305.24,UPI,Completed
+TRIP00846,2025-04-14 00:05:00,Pune,Uber Comfort,17.4,41,481.73,Card,Completed
+TRIP00847,2025-01-22 14:00:00,Hyderabad,UberX,28.3,81,489.05,Wallet,Completed
+TRIP00848,2025-06-22 05:29:00,Pune,Uber Black,29.3,56,978.75,UPI,Completed
+TRIP00849,2025-02-01 15:02:00,Delhi,UberX,7.7,15,144.46,Card,Completed
+TRIP00850,2025-02-27 10:03:00,Bengaluru,UberXL,8.0,64,187.5,UPI,Completed
+TRIP00851,2025-01-11 14:37:00,Pune,UberXL,6.6,59,194.75,Wallet,Completed
+TRIP00852,2025-01-19 17:06:00,Mumbai,Uber Black,17.8,28,654.17,Card,Completed
+TRIP00853,2025-03-15 22:23:00,Mumbai,UberX,5.6,25,160.11,Card,Completed
+TRIP00854,2025-03-26 19:18:00,Bengaluru,UberX,12.6,44,217.62,UPI,Completed
+TRIP00855,2025-01-24 05:56:00,Delhi,UberXL,31.3,66,683.8,Wallet,Cancelled
+TRIP00856,2025-02-18 19:10:00,Mumbai,UberXL,2.3,39,137.49,Cash,Completed
+TRIP00857,2025-01-28 03:29:00,Delhi,UberXL,17.2,28,400.46,Wallet,Completed
+TRIP00858,2025-03-06 19:04:00,Pune,UberXL,20.1,27,456.35,Cash,Completed
+TRIP00859,2025-01-07 16:31:00,Bengaluru,UberXL,2.9,84,147.43,UPI,Completed
+TRIP00860,2025-02-02 03:34:00,Hyderabad,Uber Black,17.1,20,636.08,UPI,Completed
+TRIP00861,2025-01-20 22:57:00,Mumbai,UberXL,22.2,41,513.77,UPI,Completed
+TRIP00862,2025-06-26 22:41:00,Bengaluru,Uber Black,4.8,77,205.81,Cash,Completed
+TRIP00863,2025-06-26 19:39:00,Hyderabad,Uber Comfort,26.7,34,652.28,Cash,Completed
+TRIP00864,2025-03-13 08:34:00,Hyderabad,Uber Comfort,24.1,27,565.39,UPI,Completed
+TRIP00865,2025-06-21 05:20:00,Mumbai,Uber Comfort,16.0,70,442.62,Card,Completed
+TRIP00866,2025-01-30 11:42:00,Hyderabad,UberXL,12.3,48,280.9,Wallet,Completed
+TRIP00867,2025-05-18 10:37:00,Bengaluru,UberX,16.7,69,282.15,Card,Completed
+TRIP00868,2025-06-29 01:36:00,Hyderabad,UberXL,14.3,18,341.9,Card,Completed
+TRIP00869,2025-03-07 19:27:00,Mumbai,UberXL,21.2,50,445.89,Card,Completed
+TRIP00870,2025-01-06 21:19:00,Hyderabad,UberX,29.2,83,465.33,UPI,Completed
+TRIP00871,2025-04-22 11:53:00,Mumbai,Uber Black,8.8,54,321.77,UPI,Completed
+TRIP00872,2025-06-19 06:38:00,Delhi,Uber Comfort,24.8,43,640.62,Wallet,Completed
+TRIP00873,2025-02-04 15:20:00,Bengaluru,Uber Black,4.4,10,223.21,Wallet,Completed
+TRIP00874,2025-05-24 08:41:00,Mumbai,Uber Black,23.4,23,818.01,UPI,Completed
+TRIP00875,2025-03-25 20:02:00,Pune,Uber Black,17.7,82,643.25,Wallet,Completed
+TRIP00876,2025-06-20 13:42:00,Delhi,UberXL,23.9,66,505.48,UPI,Completed
+TRIP00877,2025-05-26 08:39:00,Hyderabad,Uber Comfort,16.3,46,421.3,Wallet,Completed
+TRIP00878,2025-01-16 13:37:00,Mumbai,Uber Black,17.8,61,636.65,Wallet,Completed
+TRIP00879,2025-01-13 09:26:00,Pune,UberX,28.0,53,453.47,Card,Completed
+TRIP00880,2025-06-06 19:43:00,Pune,UberXL,2.6,78,140.35,Card,Completed
+TRIP00881,2025-01-30 22:48:00,Pune,UberXL,5.7,19,177.83,Wallet,Completed
+TRIP00882,2025-02-24 14:39:00,Hyderabad,UberXL,24.8,74,565.0,Cash,Completed
+TRIP00883,2025-01-16 19:34:00,Hyderabad,Uber Black,10.1,61,390.75,Wallet,Completed
+TRIP00884,2025-04-09 08:22:00,Bengaluru,UberXL,4.5,36,160.86,Card,Completed
+TRIP00885,2025-01-07 09:55:00,Mumbai,Uber Comfort,2.5,34,110.57,Card,Cancelled
+TRIP00886,2025-06-28 10:21:00,Pune,UberX,23.6,73,400.75,Wallet,Completed
+TRIP00887,2025-03-24 14:06:00,Delhi,UberXL,5.9,13,161.36,Card,Completed
+TRIP00888,2025-04-29 16:36:00,Hyderabad,Uber Black,15.1,57,535.84,Wallet,Completed
+TRIP00889,2025-04-05 19:57:00,Hyderabad,UberX,8.7,58,171.39,Cash,Completed
+TRIP00890,2025-03-29 08:57:00,Pune,Uber Comfort,22.5,30,565.47,UPI,Completed
+TRIP00891,2025-01-13 04:53:00,Delhi,UberX,17.0,8,274.46,Card,Completed
+TRIP00892,2025-01-23 16:43:00,Bengaluru,Uber Comfort,14.4,14,405.23,Card,Completed
+TRIP00893,2025-06-08 10:18:00,Mumbai,Uber Black,26.6,32,946.1,UPI,Completed
+TRIP00894,2025-05-17 01:52:00,Mumbai,Uber Black,7.0,61,282.14,Wallet,Completed
+TRIP00895,2025-05-28 08:38:00,Pune,UberXL,19.3,35,458.04,Wallet,Completed
+TRIP00896,2025-05-28 06:36:00,Bengaluru,UberX,22.8,31,413.83,UPI,Completed
+TRIP00897,2025-06-16 18:30:00,Delhi,Uber Black,31.8,14,1109.12,UPI,Completed
+TRIP00898,2025-05-20 08:00:00,Bengaluru,Uber Black,28.3,31,978.75,Cash,Completed
+TRIP00899,2025-03-13 02:07:00,Hyderabad,UberXL,7.9,83,209.52,Cash,Completed
+TRIP00900,2025-01-27 20:34:00,Delhi,UberX,29.9,51,462.08,Wallet,Completed
+TRIP00901,2025-01-25 18:19:00,Hyderabad,UberX,25.6,72,448.34,Wallet,Completed
+TRIP00902,2025-04-18 06:06:00,Pune,UberXL,3.3,82,127.87,Card,Completed
+TRIP00903,2025-04-02 12:24:00,Bengaluru,UberXL,17.8,12,436.91,Card,Completed
+TRIP00904,2025-05-01 06:50:00,Hyderabad,UberXL,17.5,42,431.14,UPI,Completed
+TRIP00905,2025-05-23 06:33:00,Bengaluru,UberXL,11.9,68,317.56,Card,Cancelled
+TRIP00906,2025-02-09 08:10:00,Pune,Uber Black,27.2,6,954.81,Wallet,Cancelled
+TRIP00907,2025-01-02 02:47:00,Delhi,Uber Comfort,26.0,58,640.73,Wallet,Completed
+TRIP00908,2025-03-11 06:32:00,Delhi,UberX,12.4,5,255.08,Card,Completed
+TRIP00909,2025-06-19 09:37:00,Hyderabad,Uber Comfort,12.8,6,365.29,Cash,Completed
+TRIP00910,2025-04-27 07:29:00,Mumbai,Uber Comfort,7.5,48,248.55,Wallet,Completed
+TRIP00911,2025-02-02 15:42:00,Hyderabad,Uber Black,28.4,30,991.85,Wallet,Completed
+TRIP00912,2025-03-29 20:48:00,Bengaluru,Uber Black,30.4,71,1061.38,Wallet,Completed
+TRIP00913,2025-03-25 11:12:00,Bengaluru,Uber Comfort,6.6,33,185.3,Card,Cancelled
+TRIP00914,2025-05-31 10:43:00,Mumbai,UberXL,1.4,17,101.79,UPI,Completed
+TRIP00915,2025-02-06 19:05:00,Mumbai,UberX,19.4,39,361.52,Wallet,Completed
+TRIP00916,2025-04-27 01:19:00,Bengaluru,Uber Black,10.3,69,421.93,UPI,Completed
+TRIP00917,2025-06-17 04:56:00,Mumbai,UberX,9.8,42,193.94,UPI,Completed
+TRIP00918,2025-05-17 01:05:00,Mumbai,Uber Black,32.0,54,1095.71,UPI,Completed
+TRIP00919,2025-03-07 20:36:00,Hyderabad,Uber Black,18.4,20,684.5,Wallet,Completed
+TRIP00920,2025-06-08 22:36:00,Mumbai,Uber Black,6.1,61,252.48,Wallet,Completed
+TRIP00921,2025-04-23 03:45:00,Bengaluru,Uber Comfort,1.1,6,59.89,Card,Completed
+TRIP00922,2025-06-11 14:35:00,Mumbai,Uber Comfort,31.0,13,770.43,Card,Completed
+TRIP00923,2025-02-15 13:32:00,Pune,UberXL,4.4,59,132.74,Wallet,Completed
+TRIP00924,2025-04-21 19:01:00,Delhi,Uber Comfort,4.8,78,197.97,Wallet,Completed
+TRIP00925,2025-02-18 23:42:00,Hyderabad,Uber Black,1.1,77,111.48,UPI,Completed
+TRIP00926,2025-04-29 20:42:00,Hyderabad,UberX,25.2,42,392.15,UPI,Completed
+TRIP00927,2025-01-30 09:19:00,Hyderabad,UberX,7.0,76,148.64,Card,Completed
+TRIP00928,2025-03-22 14:23:00,Mumbai,UberXL,5.4,80,140.41,Card,Completed
+TRIP00929,2025-01-08 04:33:00,Mumbai,UberX,7.0,74,148.88,Card,Completed
+TRIP00930,2025-03-23 01:10:00,Bengaluru,UberX,14.0,84,251.69,Wallet,Completed
+TRIP00931,2025-02-10 01:26:00,Hyderabad,Uber Comfort,16.7,47,451.41,Card,Completed
+TRIP00932,2025-05-21 16:18:00,Pune,Uber Comfort,18.9,36,483.77,Card,Completed
+TRIP00933,2025-06-17 09:47:00,Mumbai,UberXL,26.7,48,596.93,Cash,Completed
+TRIP00934,2025-05-10 04:40:00,Pune,Uber Black,12.5,27,467.22,UPI,Completed
+TRIP00935,2025-01-30 07:50:00,Pune,UberX,29.9,17,458.53,Card,Completed
+TRIP00936,2025-06-01 17:46:00,Delhi,Uber Black,16.0,10,565.47,Cash,Completed
+TRIP00937,2025-03-28 15:56:00,Mumbai,Uber Comfort,3.1,39,145.9,UPI,Completed
+TRIP00938,2025-05-19 16:11:00,Mumbai,UberX,27.0,76,465.7,UPI,Completed
+TRIP00939,2025-01-02 14:50:00,Mumbai,UberX,29.8,30,513.62,UPI,Completed
+TRIP00940,2025-02-01 13:28:00,Delhi,Uber Black,7.1,28,316.82,UPI,Completed
+TRIP00941,2025-02-07 05:48:00,Pune,UberXL,27.3,61,557.5,UPI,Completed
+TRIP00942,2025-03-29 21:32:00,Delhi,UberXL,31.0,66,626.64,UPI,Completed
+TRIP00943,2025-04-01 01:44:00,Pune,UberX,15.8,20,286.79,Cash,Completed
+TRIP00944,2025-06-18 05:41:00,Bengaluru,UberXL,3.3,55,110.5,Card,Completed
+TRIP00945,2025-04-01 14:08:00,Delhi,Uber Comfort,6.2,50,229.01,Card,Completed
+TRIP00946,2025-01-16 03:00:00,Delhi,Uber Comfort,21.1,18,560.35,Wallet,Completed
+TRIP00947,2025-06-04 18:51:00,Mumbai,Uber Black,25.8,57,878.9,UPI,Completed
+TRIP00948,2025-02-13 06:28:00,Pune,UberXL,26.5,85,586.99,Cash,Completed
+TRIP00949,2025-04-15 04:32:00,Pune,Uber Black,4.6,40,238.42,Wallet,Completed
+TRIP00950,2025-01-29 13:09:00,Hyderabad,UberXL,24.9,74,533.25,Wallet,Cancelled
+TRIP00951,2025-03-12 01:51:00,Bengaluru,UberXL,23.5,48,504.54,Card,Completed
+TRIP00952,2025-04-21 22:57:00,Pune,UberXL,11.0,43,286.74,UPI,Cancelled
+TRIP00953,2025-05-08 03:34:00,Delhi,Uber Comfort,19.6,59,489.27,UPI,Completed
+TRIP00954,2025-05-27 08:28:00,Pune,Uber Comfort,29.8,76,708.4,Card,Completed
+TRIP00955,2025-01-08 11:09:00,Hyderabad,UberXL,8.7,46,255.87,Cash,Completed
+TRIP00956,2025-01-13 12:11:00,Pune,UberX,13.3,6,231.65,Wallet,Cancelled
+TRIP00957,2025-05-02 09:18:00,Mumbai,UberX,8.2,22,197.19,Card,Completed
+TRIP00958,2025-01-13 00:15:00,Delhi,UberXL,17.8,14,410.08,UPI,Completed
+TRIP00959,2025-05-10 04:57:00,Mumbai,UberX,7.5,34,184.15,Card,Completed
+TRIP00960,2025-02-25 15:51:00,Hyderabad,UberX,22.6,49,363.01,UPI,Completed
+TRIP00961,2025-02-17 09:57:00,Mumbai,UberX,18.5,50,333.94,UPI,Completed
+TRIP00962,2025-05-17 10:53:00,Pune,UberXL,1.3,44,92.35,Cash,Completed
+TRIP00963,2025-06-27 15:14:00,Delhi,UberXL,29.3,66,638.51,Cash,Completed
+TRIP00964,2025-06-21 10:28:00,Pune,UberXL,24.5,47,539.08,Card,Completed
+TRIP00965,2025-04-16 02:15:00,Mumbai,UberXL,20.8,33,482.61,Cash,Completed
+TRIP00966,2025-02-06 10:56:00,Hyderabad,UberX,9.6,83,207.09,Wallet,Completed
+TRIP00967,2025-06-18 02:20:00,Hyderabad,Uber Black,8.1,10,354.09,Wallet,Completed
+TRIP00968,2025-05-01 06:41:00,Delhi,Uber Comfort,7.0,16,234.67,UPI,Completed
+TRIP00969,2025-04-29 09:07:00,Delhi,UberXL,24.4,53,526.75,Card,Completed
+TRIP00970,2025-01-21 13:55:00,Hyderabad,UberX,3.4,66,102.39,Wallet,Completed
+TRIP00971,2025-06-03 05:41:00,Bengaluru,Uber Comfort,2.4,59,93.54,Cash,Completed
+TRIP00972,2025-01-26 17:45:00,Delhi,Uber Comfort,2.0,41,117.91,Card,Completed
+TRIP00973,2025-06-15 21:52:00,Mumbai,UberXL,15.5,41,330.0,Cash,Completed
+TRIP00974,2025-05-09 09:31:00,Bengaluru,Uber Comfort,2.8,5,132.77,Cash,Completed
+TRIP00975,2025-04-08 17:27:00,Mumbai,Uber Comfort,5.9,36,170.66,UPI,Completed
+TRIP00976,2025-02-20 19:07:00,Bengaluru,UberX,13.8,58,244.41,UPI,Completed
+TRIP00977,2025-05-17 19:10:00,Delhi,UberXL,21.2,84,468.9,Wallet,Completed
+TRIP00978,2025-01-07 18:39:00,Delhi,Uber Black,7.6,55,313.83,Cash,Completed
+TRIP00979,2025-04-13 21:52:00,Mumbai,UberX,13.5,50,247.74,UPI,Completed
+TRIP00980,2025-03-22 07:36:00,Pune,UberXL,12.9,78,336.57,UPI,Completed
+TRIP00981,2025-01-08 07:15:00,Hyderabad,UberX,27.2,49,427.08,Cash,Completed
+TRIP00982,2025-04-24 19:22:00,Delhi,Uber Black,24.8,34,876.43,Wallet,Completed
+TRIP00983,2025-01-02 17:28:00,Delhi,UberX,1.6,74,64.32,UPI,Completed
+TRIP00984,2025-01-03 06:39:00,Pune,Uber Comfort,17.6,55,486.27,UPI,Completed
+TRIP00985,2025-01-29 18:38:00,Pune,Uber Comfort,8.8,39,289.99,UPI,Completed
+TRIP00986,2025-05-09 08:22:00,Bengaluru,Uber Black,17.0,69,583.21,Cash,Cancelled
+TRIP00987,2025-03-15 00:10:00,Mumbai,Uber Comfort,8.0,48,213.55,Wallet,Completed
+TRIP00988,2025-02-28 07:30:00,Hyderabad,Uber Comfort,11.6,84,297.54,UPI,Completed
+TRIP00989,2025-01-28 11:47:00,Delhi,Uber Black,31.7,9,1068.77,Card,Completed
+TRIP00990,2025-01-26 21:52:00,Hyderabad,UberX,24.6,43,423.66,UPI,Completed
+TRIP00991,2025-01-30 09:58:00,Delhi,UberXL,17.2,61,408.89,Card,Completed
+TRIP00992,2025-02-13 01:41:00,Hyderabad,Uber Black,17.1,27,610.4,Cash,Completed
+TRIP00993,2025-06-01 05:36:00,Hyderabad,Uber Black,10.9,76,391.15,Wallet,Completed
+TRIP00994,2025-04-25 16:04:00,Pune,UberX,16.8,76,288.77,Wallet,Completed
+TRIP00995,2025-04-19 15:26:00,Bengaluru,UberXL,29.3,82,602.97,Card,Completed
+TRIP00996,2025-06-21 05:48:00,Bengaluru,UberXL,31.3,26,677.6,Card,Completed
+TRIP00997,2025-05-20 11:14:00,Pune,Uber Comfort,26.5,9,669.47,UPI,Completed
+TRIP00998,2025-05-19 05:57:00,Delhi,UberXL,9.3,38,237.27,UPI,Completed
+TRIP00999,2025-02-01 08:17:00,Mumbai,Uber Comfort,29.4,29,695.23,Cash,Completed
+TRIP01000,2025-03-17 06:32:00,Bengaluru,UberX,29.3,65,499.01,UPI,Completed
